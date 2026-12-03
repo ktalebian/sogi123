@@ -51,12 +51,41 @@ async function serveFile(request, bucket, file, status) {
   headers.set('Content-Length',String(range ? range.length : file.size));
   return new Response(request.method === 'HEAD' ? null : object.body, {status,headers});
 }
-export default {
+const archive = {
   async fetch(request, env) {
     const path = decodePath(request);
     
     if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null,{status:405,headers:{Allow:'GET, HEAD'}});
     const entry = findFile(path);
     return serveFile(request, env.BUCKET, entry || files['/404.html'], entry ? 200 : 404);
+  }
+};
+
+const allowedObjects = new Map(Object.values({"/_archive/search/fr/index.html": {"sha256": "10fcf437e638ec54f6282368102522f1c17d36d1314e20d5b2e73362efa121b1", "size": 129951, "mime": "text/html; charset=utf-8"}, "/_archive/search/en/index.html": {"sha256": "5ede55172bbac0c26a9b5ba839b494c0a31cd851d502e0229673f928ef587efc", "size": 129140, "mime": "text/html; charset=utf-8"}, "/_archive/catalog/search.js": {"sha256": "ebe05c0e4fe290cfc2884441f22b4bdc2e9fa3341cc85e08df1d3d9a8d1611f8", "size": 2060, "mime": "text/javascript; charset=utf-8"}}).map(file => [file.sha256, file.size]));
+async function importFile(request, bucket, path) {
+  const hash = path.slice('/__preserve/'.length);
+  if (!allowedObjects.has(hash)) return new Response(null, {status:404});
+  const length = request.headers.get('Content-Length');
+  if (length === null) return new Response(null, {status:411});
+  if (length !== String(allowedObjects.get(hash))) return new Response(null, {status:400});
+  try {
+    // R2 verifies SHA-256 before committing and consumes the body as a stream.
+    const result = await bucket.put('archive/' + hash, request.body || new Uint8Array(0), {
+      sha256: hash, onlyIf: {etagDoesNotMatch:'*'}
+    });
+    return new Response(null, {status: result ? 201 : 204});
+  } catch (error) {
+    if (/checksum|digest|hash mismatch|bad.?digest/i.test(String(error))) return new Response(null, {status:422});
+    throw error;
+  }
+}
+
+export default {
+  async fetch(request, env) {
+    const path = decodePath(request);
+    if (request.method === 'PUT' && path?.startsWith('/__preserve/')) {
+      return importFile(request, env.BUCKET, path);
+    }
+    return archive.fetch(request, env);
   }
 };

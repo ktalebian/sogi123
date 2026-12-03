@@ -1,0 +1,15 @@
+{
+  "sitemap_urls": 274,
+  "missing_sitemap_urls": [],
+  "library_originals": 236,
+  "missing_library_originals": [],
+  "differing_media_with_raw_capture": [],
+  "html_files": 522,
+  "file_count": 1029,
+  "unresolved_local_targets": {},
+  "upstream_interactive_or_visual_urls": {
+    "https://www.sogieducation.org/": [
+      "/_resources/podcast/"
+    ]
+  }
+}

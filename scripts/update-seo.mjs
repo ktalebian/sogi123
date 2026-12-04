@@ -76,7 +76,7 @@ function metadata(context, entry) {
 
 // Patch the parsed head elements at their source locations. Serializing entire
 // captures would also rewrite the preserved WordPress markup, scripts and CSS.
-function replaceHead(source, $, generated) {
+function updateDocument(source, $, generated) {
   const title = $('head > title').first()[0];
   if (!title) throw new Error('Missing original title');
   const nodes = $('head').contents().toArray().filter(node =>
@@ -94,6 +94,12 @@ function replaceHead(source, $, generated) {
     }
     return { start, end, replacement };
   });
+  // The closure notice is repeated across the archive. Leave its visible text
+  // intact and let search snippets draw from the content of each page.
+  for (const popup of $('div.ays-pb-modals.av_pop_modals_2:not([data-nosnippet])').toArray()) {
+    const end = popup.sourceCodeLocation.startTag.endOffset - 1;
+    edits.push({ start: end, end, replacement: ' data-nosnippet' });
+  }
   let result = source;
   for (const { start, end, replacement } of edits.reverse()) {
     result = result.slice(0, start) + replacement + result.slice(end);
@@ -118,7 +124,7 @@ for (const file of globSync('**/*.html', { cwd: dist }).sort()) {
     if (entry) indexed.add(path);
     const language = entry?.language ?? $('html').attr('lang') ?? 'en-CA';
     const context = { path, language, group: entry?.group, $, $original: originalDocument(path), origin: ARCHIVE_ORIGIN };
-    result = replaceHead(source, $, metadata(context, entry));
+    result = updateDocument(source, $, metadata(context, entry));
   }
   if (source === result) continue;
   if (check) throw new Error('Stale archive metadata: ' + path);

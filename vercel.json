@@ -3,5 +3,13 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": true,
-  "buildCommand": ""
+  "buildCommand": "",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "sogi123.vercel.app" }],
+      "destination": "https://sogi123archive.org/:path*",
+      "permanent": true
+    }
+  ]
 }

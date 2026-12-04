@@ -5,19 +5,41 @@
       window.doNotTrack === '1' || !window.fetch) return;
 
   const language = document.documentElement.lang.startsWith('fr') ? 'fr' : 'en';
-  function record(event) {
-    fetch('/api/usage/', {
+  function send(body) {
+    return fetch('/api/usage/', {
       method: 'POST',
       headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({event, language, section}),
+      body: JSON.stringify(body),
       credentials: 'omit',
       referrerPolicy: 'no-referrer',
       keepalive: true
-    }).catch(() => {});
+    });
+  }
+
+  function record(event) {
+    send({event, language, section}).catch(() => {});
+  }
+
+  async function countDailyBrowser() {
+    const key = 'sogi-archive-last-counted-day';
+    async function count() {
+      const today = new Date().toISOString().slice(0, 10);
+      const previous = localStorage.getItem(key);
+      if (previous === today) return;
+
+      // Check that this browser can remember the date before counting it.
+      localStorage.setItem(key, previous ?? ' '.repeat(today.length));
+      if (previous === null) localStorage.removeItem(key);
+      const response = await send({event: 'daily_browser'});
+      if (response.ok) localStorage.setItem(key, today);
+    }
+    if (navigator.locks) return navigator.locks.request(key, count);
+    return count();
   }
 
   function countLoad() {
     record('page_view');
+    countDailyBrowser().catch(() => {});
     if (section !== 'search') return;
     const params = new URLSearchParams(location.search);
     const navigation = performance.getEntriesByType('navigation')[0];

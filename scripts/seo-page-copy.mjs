@@ -1,8 +1,8 @@
 // Editorial copy for the bilingual site sections and news stories.
 export default {
   "/": {
-    "name": "Inclusive education and teaching resources",
-    "description": "Explore SOGI 123 lesson plans, classroom tools and answers for families about sexual orientation and gender identity in Canadian schools."
+    "title": "SOGI 123 Archive | Inclusive education resources",
+    "description": "Browse the SOGI 123 archive for lesson plans, classroom tools and answers for families about sexual orientation and gender identity in Canadian schools."
   },
   "/2025-year-in-review/": {
     "name": "2025 year in review",
@@ -110,11 +110,11 @@ export default {
   },
   "/faites-un-don/": {
     "name": "Comment les dons soutenaient le projet",
-    "description": "Retrouvez l’appel aux dons de la fondation ARC et les activités d’éducation inclusive que les contributions de ses donateurs permettaient de soutenir."
+    "description": "Découvrez comment les dons soutenaient l’éducation inclusive de SOGI 123 et consultez l’annonce de la fondation ARC. Les archives ne recueillent pas de dons."
   },
   "/fr-home/": {
-    "name": "Éducation inclusive et ressources pédagogiques",
-    "description": "Explorez les leçons, les outils pédagogiques et les réponses aux familles sur l’orientation sexuelle et l’identité de genre dans les écoles canadiennes."
+    "title": "Archives SOGI 123 | Ressources pédagogiques sur l’OSIG",
+    "description": "Explorez les archives SOGI 123 et leurs leçons, outils et réponses aux familles sur l’orientation sexuelle et l’identité de genre dans les écoles canadiennes."
   },
   "/fr/author/emily/": {
     "name": "Les articles d’Emily",

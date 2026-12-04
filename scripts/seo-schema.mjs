@@ -78,22 +78,21 @@ function heading(path) {
 }
 
 function makeBreadcrumbs(path, home, $, french, title, origin, collectionLabel) {
+  if (path === home) return;
   const crumbs = [{ path: home, label: french ? 'Accueil' : 'Home' }];
-  if (path !== home) {
-    let section = '';
-    if ($('body').hasClass('single-resource')) section = french ? '/ressources/' : '/resources/';
-    if ($('body').hasClass('single-question')) section = french ? '/notre-travail/les-reponses-a-vos-questions/' : '/our-work/questions-answered/';
-    if ($('body').hasClass('single-post')) section = french ? '/actualites/' : '/updates/';
-    const parents = (section || path.replace(/[^/]+\/$/u, '')).split('/').filter(Boolean);
-    let parent = '/';
-    for (const part of parents) {
-      parent += part + '/';
-      const label = heading(parent);
-      if (label && parent !== home && parent !== path) crumbs.push({ path: parent, label });
-    }
-    const label = collectionLabel || text($('main h1').first().text()) || title;
-    crumbs.push({ path, label });
+  let section = '';
+  if ($('body').hasClass('single-resource')) section = french ? '/ressources/' : '/resources/';
+  if ($('body').hasClass('single-question')) section = french ? '/notre-travail/les-reponses-a-vos-questions/' : '/our-work/questions-answered/';
+  if ($('body').hasClass('single-post')) section = french ? '/actualites/' : '/updates/';
+  const parents = (section || path.replace(/[^/]+\/$/u, '')).split('/').filter(Boolean);
+  let parent = '/';
+  for (const part of parents) {
+    parent += part + '/';
+    const label = heading(parent);
+    if (label && parent !== home && parent !== path) crumbs.push({ path: parent, label });
   }
+  const label = collectionLabel || text($('main h1').first().text()) || title;
+  crumbs.push({ path, label });
   return {
     '@type': 'BreadcrumbList',
     '@id': new URL(path + '#breadcrumb', origin).href,
@@ -112,10 +111,11 @@ export function getSeoSchema(args) {
   const url = new URL(path, origin).href;
   const website = {
     '@type': 'WebSite',
-    '@id': new URL(home + '#website', origin).href,
-    url: new URL(home, origin).href,
-    name: french ? 'Archives SOGI 123' : 'SOGI 123 Archive',
-    inLanguage: locale
+    '@id': new URL('/#website', origin).href,
+    url: new URL('/', origin).href,
+    name: 'SOGI 123 Archive',
+    alternateName: 'Archives SOGI 123',
+    inLanguage: ['en-CA', 'fr-CA']
   };
   const original = originalGraph($original);
   const pageRecord = original.find(node => ['WebPage', 'CollectionPage', 'ProfilePage'].includes(node['@type']));
@@ -133,7 +133,7 @@ export function getSeoSchema(args) {
   const page = {
     '@type': archiveIndex || $('main .resources-page, main .updates-page').length ? 'CollectionPage' : 'WebPage',
     '@id': url, url, name: title, description, inLanguage: locale,
-    isPartOf: { '@id': website['@id'] }, breadcrumb: { '@id': crumbs['@id'] },
+    isPartOf: { '@id': website['@id'] },
     primaryImageOfPage: { '@id': imageNode['@id'] }
   };
   // Only attribute a source when its captured canonical points to the very same route.
@@ -142,7 +142,11 @@ export function getSeoSchema(args) {
     const originalUrl = new URL(source, sourceOrigin);
     if (originalUrl.origin === sourceOrigin && decodeURI(originalUrl.pathname) === decodeURI(path)) page.isBasedOn = originalUrl.href;
   }
-  const graph = [website, page, crumbs, imageNode];
+  const graph = [website, page, imageNode];
+  if (crumbs) {
+    page.breadcrumb = { '@id': crumbs['@id'] };
+    graph.push(crumbs);
+  }
   if (originalArticle && $('body').hasClass('single-post')) {
     const article = {
       '@type': 'Article', '@id': url + '#article', headline: text($('main h1').first().text()) || originalArticle.headline,

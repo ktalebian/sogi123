@@ -10,7 +10,7 @@ export function getSeoCopy({path, language, $, $original}) {
   const brand = french ? 'Archives SOGI 123' : 'SOGI 123 Archive';
   const slug = decodeURIComponent(path).replace(/(?:index\.html)?\/?$/, '/');
   const copy = editorialCopy.get(slug);
-  if (copy) return {title: copy.name + ' | ' + brand, description: copy.description};
+  if (copy) return {title: copy.title ?? copy.name + ' | ' + brand, description: copy.description};
 
   // For a new page without editorial copy, use only its own published wording.
   const source = $original || $;

@@ -27,7 +27,12 @@
   for (const entry of index) {
     if (words.length && words.every(word => entry.searchText.includes(word))) {
       const title = normalize(entry.title);
-      const score = title.includes(keyword) ? 3 : words.every(word => title.includes(word)) ? 2 : words.some(word => title.includes(word)) ? 1 : 0;
+      let score = 0;
+      if (title.includes(keyword)) score = 5;
+      else if (words.every(word => title.includes(word))) score = 4;
+      else if (words.some(word => title.includes(word))) score = 3;
+      else if (words.length > 1 && normalize(entry.excerpt).includes(keyword)) score = 2;
+      else if (words.length > 1 && entry.content?.includes(keyword)) score = 1;
       scored.push({entry, score});
     }
   }

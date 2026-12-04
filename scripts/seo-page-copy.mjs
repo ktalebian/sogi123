@@ -12,6 +12,14 @@ export default {
     "name": "Page not found",
     "description": "The requested page could not be found in the SOGI 123 archive. Return to the homepage to browse teaching resources and answers for families."
   },
+  "/_archive/references/en/": {
+    "name": "Links cited in the PDFs",
+    "description": "Find updated or archived destinations for links printed in SOGI 123 PDFs, listed by filename and page number."
+  },
+  "/_archive/references/fr/": {
+    "name": "Liens cités dans les PDF",
+    "description": "Retrouvez, par fichier et par page, les adresses actuelles ou archivées des liens cités dans les PDF de SOGI 123."
+  },
   "/_archive/search/en/": {
     "name": "Search the archive",
     "description": "Search the English archive for classroom resources, educator network updates and answers to questions about sexual orientation and gender identity in schools."
@@ -89,8 +97,8 @@ export default {
     "description": "En février 2024, le personnel enseignant de l’Alberta et de la Saskatchewan s’est réuni pour une demi-journée de discussions sur l’éducation inclusive."
   },
   "/donate/": {
-    "name": "Archived donation page unavailable",
-    "description": "The original English donation page was unavailable when this site was archived. Return to the homepage to explore the preserved materials."
+    "name": "Donations and the SOGI 123 archive",
+    "description": "Learn how donations supported SOGI 123 and read the foundation’s closure announcement. This archive does not collect donations."
   },
   "/evaluation-par-lubc-du-programme-sogi-123-dans-les-ecoles-de-la-colombie-britannique/": {
     "name": "L’évaluation de SOGI 123 par l’UBC",

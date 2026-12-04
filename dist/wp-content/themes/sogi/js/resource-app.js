@@ -95,7 +95,7 @@ new Vue({
           ? "&resource_type=" + Number(this.selectedType)
           : "";
       let search_term =
-        this.searchTerm !== null ? "&search=" + this.searchTerm : "";
+        this.searchTerm !== null ? "&search=" + encodeURIComponent(this.searchTerm) : "";
       // let filters = program_region + program_age + program_season + program_type + program_availability + program_delivery;
 
       let filters = [
@@ -157,7 +157,7 @@ new Vue({
           : "";
 
       let search_term =
-        this.searchTerm !== null ? "&search=" + this.searchTerm : "";
+        this.searchTerm !== null ? "&search=" + encodeURIComponent(this.searchTerm) : "";
 
       // let filters = program_region + program_age + program_season + program_type + program_availability + program_delivery;
 

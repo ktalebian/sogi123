@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/_resources/transcarebc.ca/Faire-des-erreurs-et-les-corriger.pdf",
+    "source": "http://www.phsa.ca/transcarebc/Documents/HealthProf/Faire_des_erreurs_et_les_corriger.pdf",
+    "publisherUrl": "https://www.transcarebc.ca/sites/default/files/2024-05/Faire%20des%20erreurs%20et%20les%20corriger.pdf",
+    "archivedUrls": [
+      "https://web.archive.org/web/20240225195111id_/http://www.phsa.ca/transcarebc/Documents/HealthProf/Faire_des_erreurs_et_les_corriger.pdf",
+      "https://web.archive.org/web/20221105173653id_/http://www.phsa.ca/transcarebc/Documents/HealthProf/Faire_des_erreurs_et_les_corriger.pdf"
+    ],
+    "sha256": "159d0b8c7e598e3107cacc9319e7acf704164fa6b9003df947dce1e3c2da3283",
+    "bytes": 439624
+  },
+  {
+    "path": "/_resources/static1.squarespace.com/K-12-SOGI-Books-List.pdf",
+    "source": "https://static1.squarespace.com/static/5a581110b1ffb6a179642671/t/62f1676a7f28cd1849180351/1659987819074/K-12+SOGI+Books+List.pdf",
+    "archivedUrls": [
+      "https://web.archive.org/web/20221101151242id_/https://static1.squarespace.com/static/5a581110b1ffb6a179642671/t/62f1676a7f28cd1849180351/1659987819074/K-12+SOGI+Books+List.pdf"
+    ],
+    "sha256": "dc8e309403dae71eaeb00b45c6aa64aac16c67d4d9d60ed5b50832c9146436f3",
+    "bytes": 238669
+  }
+]

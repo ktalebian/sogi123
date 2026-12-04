@@ -72,12 +72,38 @@
     });
     // Keep desktop flyouts open while keyboard focus moves among descendants.
     item.addEventListener('focusin', () => {
-      if (!mobile.matches) item.classList.add('focus');
+      if (!mobile.matches) {
+        list.hidden = false;
+        item.classList.add('focus');
+      }
     });
     item.addEventListener('focusout', event => {
       if (!mobile.matches && !item.contains(event.relatedTarget)) item.classList.remove('focus');
     });
+    if (item.parentElement === menu) {
+      item.addEventListener('pointerenter', () => {
+        if (!mobile.matches) list.hidden = false;
+      });
+      link.addEventListener('keydown', event => {
+        if (!mobile.matches && event.key === 'ArrowDown') {
+          event.preventDefault();
+          list.hidden = false;
+          list.querySelector('a[href]').focus();
+        }
+      });
+    }
   }
+
+  // Escape also dismisses flyouts opened by hover while focus is elsewhere.
+  document.addEventListener('keydown', event => {
+    if (mobile.matches || event.key !== 'Escape' || event.defaultPrevented) return;
+    const flyouts = menu.querySelectorAll(':scope > li:is(:hover, :focus-within) > ul:not([hidden])');
+    for (const list of flyouts) {
+      if (list.contains(document.activeElement)) list.parentElement.querySelector('a').focus();
+      list.hidden = true;
+      event.preventDefault();
+    }
+  });
 
   setDrawer(false);
   toggle.addEventListener('click', () => {

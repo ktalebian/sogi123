@@ -14,7 +14,10 @@ const archiveCatalog = {
     const params = url.searchParams;
     const words = (params.get('search') || '').toLocaleLowerCase().normalize('NFD').replace(/\p{M}/gu, '').trim().split(/\s+/).filter(Boolean);
     const taxonomies = ['region', 'grade_level', 'resource_language', 'resource_type', 'question-category', 'categories'];
+    // Resources are intentionally bilingual. FAQ and news templates display only their page language.
+    const pageLanguage = document.documentElement.lang.split('-')[0];
     const filtered = rows.filter(row =>
+      (kind === 'resource' || row.language === pageLanguage) &&
       taxonomies.every(key => !params.has(key) || row[key]?.includes(Number(params.get(key)))) &&
       words.every(word => row.searchText.includes(word))
     );

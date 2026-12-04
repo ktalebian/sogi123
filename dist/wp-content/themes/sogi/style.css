@@ -6591,6 +6591,12 @@ input:-webkit-autofill:active {
   display: flex;
   flex-direction: column;
 }
+@media (max-width: 1099px) {
+  .flexible-content li {
+    overflow-wrap: anywhere;
+  }
+}
+
 .container-with-sidebar .flexible-content {
   margin-top: 5rem;
   position: relative;

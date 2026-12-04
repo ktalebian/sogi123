@@ -6,9 +6,9 @@
   "buildCommand": "",
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/:path(.*)",
       "has": [{ "type": "host", "value": "sogi123.vercel.app" }],
-      "destination": "https://sogi123archive.org/:path*",
+      "destination": "https://sogi123archive.org/:path",
       "permanent": true
     }
   ]

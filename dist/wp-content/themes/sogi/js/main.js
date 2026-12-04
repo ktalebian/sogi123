@@ -53,14 +53,6 @@ document.addEventListener('DOMContentLoaded', function () {
   close.tabIndex = 0;
 
   if (french) {
-    title.textContent = 'Une annonce importante concernant SOGI 123';
-    const paragraphs = dialog.querySelectorAll('.pum-content p');
-    if (paragraphs.length >= 3) {
-      paragraphs[0].textContent = 'La Fondation ARC, qui a créé et soutenu SOGI 123, met progressivement fin à ses activités.';
-      paragraphs[1].textContent = 'Même si la Fondation ARC met fin à ses activités, l’importance et les retombées de SOGI 123 demeurent. Le conseil d’administration étudie la possibilité de confier SOGI 123 à un organisme qui partage ses valeurs.';
-      const link = paragraphs[2].querySelector('a');
-      if (link) link.textContent = 'Lire l’annonce complète (en anglais)';
-    }
     const timer = dialog.querySelector('.ays_pb_timer span');
     if (timer) timer.parentElement.replaceChildren('Fermeture dans ', timer, ' secondes');
   }

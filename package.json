@@ -8,6 +8,7 @@
     "seo:check": "python3 scripts/build-catalogue-indexes.py --check && node scripts/update-seo.mjs --check"
   },
   "dependencies": {
+    "posthog-node": "6.0.6",
     "range-parser": "2.0.0"
   },
   "devDependencies": {

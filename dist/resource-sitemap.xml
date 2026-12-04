@@ -1,610 +1,852 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="/wp-content/plugins/wordpress-seo/css/main-sitemap.xsl"?>
-<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-	<url>
-		<loc>/resource/lintersectionnalite-est-pour-tout-le-monde/</loc>
-		<lastmod>2024-08-13T15:36:30+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/gender-equity-in-the-classroom-podcast/</loc>
-		<lastmod>2024-08-15T18:25:03+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/when-a-student-comes-out-to-you/</loc>
-		<lastmod>2024-08-15T18:29:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/quand-un-jeune-partage-sa-sortie-du-placard-avec-vous/</loc>
-		<lastmod>2024-08-15T18:32:39+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/ways-to-celebrate-pride/</loc>
-		<lastmod>2024-08-15T18:34:39+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/comment-celebrer-la-fierte/</loc>
-		<lastmod>2024-08-15T18:34:56+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/intersectionality-is-for-everyone/</loc>
-		<lastmod>2024-08-15T18:35:51+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/10-key-components-for-policies-and-procedures/</loc>
-		<lastmod>2024-08-15T18:39:43+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/sogi-inclusive-resource-guide/</loc>
-		<lastmod>2024-08-15T18:42:57+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/selecting-sogi-inclusive-resources/</loc>
-		<lastmod>2024-08-15T19:11:02+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/choisir-des-ressources-osig-inclusives/</loc>
-		<lastmod>2024-08-15T19:13:39+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/engaging-parents-from-the-start/</loc>
-		<lastmod>2024-08-15T19:19:56+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/impliquer-les-parents-des-le-debut/</loc>
-		<lastmod>2024-08-15T19:20:20+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/nurturing-supportive-families/</loc>
-		<lastmod>2024-08-15T19:20:55+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/encourager-le-soutien-familial/</loc>
-		<lastmod>2024-08-15T19:21:21+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/gender-and-sexuality-alliances/</loc>
-		<lastmod>2024-08-15T20:24:06+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/alliances-pour-legalite-des-genres-et-des-sexualites/</loc>
-		<lastmod>2024-08-15T20:24:37+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/how-to-do-a-5-step-sogi-scan/</loc>
-		<lastmod>2024-08-15T20:26:47+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/comment-effectuer-une-verif-sogi-en-5-etapes/</loc>
-		<lastmod>2024-08-15T20:27:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/3-steps-for-starting-your-own-sogi-educator-network/</loc>
-		<lastmod>2024-08-15T20:29:54+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/3-etapes-pour-lancer-votre-propre-reseau-deducateurs-et-deducatrices-sogi/</loc>
-		<lastmod>2024-08-15T20:31:08+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/elementary-lesson-plans/</loc>
-		<lastmod>2024-08-15T20:32:36+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/plans-de-cours-pour-le-primaire/</loc>
-		<lastmod>2024-08-15T20:33:02+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/make-every-lesson-sogi-inclusive/</loc>
-		<lastmod>2024-08-15T20:34:39+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/comment-rendre-chaque-lecon-osig-inclusive/</loc>
-		<lastmod>2024-08-15T20:35:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/3-pratiques-simples-a-ajouter-a-votre-enseignement-des-aujourdhui/</loc>
-		<lastmod>2024-08-15T20:36:27+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/3-simple-practices-to-add-to-your-teaching-today/</loc>
-		<lastmod>2024-08-15T20:36:55+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/how-to-customize-sogi-1-2-3-resources-for-your-classroom/</loc>
-		<lastmod>2024-08-15T20:38:13+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/comment-personnaliser-les-ressources-sogi-123-pour-votre-salle-de-classe/</loc>
-		<lastmod>2024-08-15T20:40:39+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/three-creative-ways-to-approach-ongoing-learning/</loc>
-		<lastmod>2024-08-15T20:55:09+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/trois-facons-creatives-daborder-le-developpement-professionnel/</loc>
-		<lastmod>2024-08-15T20:58:33+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/creer-une-bibliotheque-inclusive-en-matiere-dosig/</loc>
-		<lastmod>2024-08-22T19:40:07+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/qa-on-inclusive-bathrooms/</loc>
-		<lastmod>2024-08-22T19:56:05+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/questions-et-reponses-sur-les-salles-de-bains-inclusives/</loc>
-		<lastmod>2024-08-22T20:00:03+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/hello-my-name-is-changing/</loc>
-		<lastmod>2024-08-22T20:08:56+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/salut-mon-nouveau-nom-est/</loc>
-		<lastmod>2024-08-22T20:10:24+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/sharing-what-is-possible/</loc>
-		<lastmod>2024-08-22T20:11:52+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/name-change-tool/</loc>
-		<lastmod>2024-08-22T20:14:00+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/outil-de-changement-de-prenom/</loc>
-		<lastmod>2024-08-22T20:14:47+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/student-involvement-in-ongoing-learning/</loc>
-		<lastmod>2024-08-22T21:26:39+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/participation-des-eleves-au-developpement-professionnel/</loc>
-		<lastmod>2024-08-22T21:27:06+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/how-to-learn-from-making-mistakes/</loc>
-		<lastmod>2024-08-22T21:28:02+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/comment-apprendre-de-ses-erreurs/</loc>
-		<lastmod>2024-08-22T21:28:20+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/creating-an-effective-sogi-policy/</loc>
-		<lastmod>2024-08-22T21:29:05+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/creer-une-politique-osig-efficace/</loc>
-		<lastmod>2024-08-22T21:29:21+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/top-tips-for-effective-implementation/</loc>
-		<lastmod>2024-08-22T21:30:20+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/les-astuces-pour-une-mise-en-oeuvre-efficace/</loc>
-		<lastmod>2024-08-22T21:30:52+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/3-tips-for-effective-development/</loc>
-		<lastmod>2024-08-22T21:31:50+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/one-example-of-an-inclusive-change-room/</loc>
-		<lastmod>2024-08-29T17:41:42+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/un-exemple-de-vestiaire-inclusif/</loc>
-		<lastmod>2024-08-29T17:42:02+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/how-to-make-your-rainbow-display-a-game-changer/</loc>
-		<lastmod>2024-08-29T17:42:49+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/comment-faire-de-votre-affichage-arc-en-ciel-un-element-qui-a-un-impact/</loc>
-		<lastmod>2024-08-29T17:43:11+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/k-1-social-studies-phe-family-diversity/</loc>
-		<lastmod>2024-08-29T17:46:10+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/maternelle-et-1re-annee-sciences-humaines-et-sociales-et-education-physique-et-sante-la-diversite-familiale/</loc>
-		<lastmod>2024-08-29T17:48:12+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/k-1-social-studies-phe-name-calling/</loc>
-		<lastmod>2024-08-29T17:49:40+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/maternelle-a-la-1re-annee-sciences-humaines-et-sociales-et-education-physique-et-sante-les-injures/</loc>
-		<lastmod>2024-08-29T17:50:07+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/k-1-2-english-language-arts-gender-identity-and-friendship/</loc>
-		<lastmod>2024-08-29T17:51:41+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/k-1-2-3-english-language-arts-social-studies-phe-pronouns/</loc>
-		<lastmod>2024-08-29T17:52:48+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/2e-et-3e-annee-anglais-education-physique-et-sante-eps-identite-de-genre/</loc>
-		<lastmod>2024-08-29T17:54:09+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/2-3-english-language-arts-phe-gender-identity/</loc>
-		<lastmod>2024-08-29T17:54:39+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/k-4-english-language-arts-arts-education-gender-and-labels/</loc>
-		<lastmod>2024-08-29T17:55:55+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/k-4-english-language-arts-2slgbtq-families/</loc>
-		<lastmod>2024-08-29T17:56:40+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/2-3-4-5-english-language-arts-phe-questioning-gender-expectations/</loc>
-		<lastmod>2024-08-29T17:58:09+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/anglais-education-physique-et-sante-2e-a-la-5e-annee-remettre-en-question-les-attentes-par-rapport-au-genre/</loc>
-		<lastmod>2024-08-29T17:58:58+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/4-9-english-language-arts-exploring-phobias/</loc>
-		<lastmod>2024-08-29T17:59:59+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/4-5-physical-and-health-education-gender-identity-media-and-stereotypes/</loc>
-		<lastmod>2024-08-29T18:01:00+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/education-physique-et-sante-4e-et-5e-annee-identite-de-genre-medias-et-stereotypes/</loc>
-		<lastmod>2024-08-29T18:12:52+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/5-6-7-english-language-arts-arts-education-gender-and-diversity/</loc>
-		<lastmod>2024-08-29T18:14:45+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/5-6-7-social-studies-lgbtq-human-rights/</loc>
-		<lastmod>2024-08-29T18:15:33+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/sciences-humaines-5e-a-la-7e-annee-droits-des-personnes-lgbtq/</loc>
-		<lastmod>2024-08-29T18:16:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/5-6-7-arts-phe-gender-stereotypes-and-bullying/</loc>
-		<lastmod>2024-08-29T18:16:45+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/art-education-physique-et-sante-5e-a-la-7e-annee-stereotypes-de-genre-et-harcelement/</loc>
-		<lastmod>2024-08-29T18:17:16+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/6-7-phe-english-language-arts-gender-and-appearance-in-media/</loc>
-		<lastmod>2024-08-29T18:18:12+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/eps-anglais-6e-et-7e-annee-le-genre-et-sa-representation-dans-les-medias/</loc>
-		<lastmod>2024-08-29T18:19:10+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/eps-8e-a-la-10e-annee-et-sciences-humaines-10e-a-la-12e-annee-langue-et-terminologie/</loc>
-		<lastmod>2024-08-29T18:33:37+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/8-9-10-physical-and-health-education-10-11-12-social-studies-language-and-terminology/</loc>
-		<lastmod>2024-08-29T18:34:13+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/8-9-physical-and-health-education-gender-identity/</loc>
-		<lastmod>2024-08-29T18:35:04+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/education-physique-et-sante-8e-et-9e-annee-lidentite-de-genre/</loc>
-		<lastmod>2024-08-29T18:35:31+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/8-9-english-language-arts-gender-stereotypes-in-literature/</loc>
-		<lastmod>2024-08-29T18:36:19+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/8e-et-9e-annee-anglais-les-stereotypes-de-genre-dans-la-litterature/</loc>
-		<lastmod>2024-08-29T18:36:56+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/8-9-10-english-language-arts-social-justice-vocabulary/</loc>
-		<lastmod>2024-08-29T18:37:47+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/8-9-10-langue-anglaise-vocabulaire-de-la-justice-sociale/</loc>
-		<lastmod>2024-08-29T18:38:20+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/8-12-english-language-arts-gender-in-short-stories-and-poetry/</loc>
-		<lastmod>2024-08-29T18:39:08+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/anglais-8e-a-la-12e-annee-lidentite-de-genre-dans-la-nouvelle-et-la-poesie/</loc>
-		<lastmod>2024-08-29T18:39:39+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/sciences-humaines-etudes-autochtones-10e-a-la-12e-annee-perspective-des-premiers-peuples-sur-le-genre/</loc>
-		<lastmod>2024-08-29T18:40:31+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/10-11-12-science-life-sciences-biology-anatomy-and-physiology-intersex-biology/</loc>
-		<lastmod>2024-08-29T18:44:31+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/learning-module-sogi-indigeneity/</loc>
-		<lastmod>2025-01-22T23:34:20+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/learning-module-inclusive-environments/</loc>
-		<lastmod>2025-01-22T23:34:20+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/sogi-leadership/</loc>
-		<lastmod>2025-01-22T23:34:20+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/learning-module-sogi-intersectionality/</loc>
-		<lastmod>2025-01-22T23:34:20+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/learning-module-sogi-qa/</loc>
-		<lastmod>2025-01-22T23:34:37+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/module-dapprentissage-losig-et-lintersectionnalite/</loc>
-		<lastmod>2025-01-22T23:37:23+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/two-spirit-belonging-in-sogi-inclusive-frameworks/</loc>
-		<lastmod>2025-02-21T01:00:40+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/8-steps-to-meaningful-allyship/</loc>
-		<lastmod>2025-02-26T19:51:24+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/8-etapes-pour-un-soutien-communautaire-significatif/</loc>
-		<lastmod>2025-02-26T19:52:21+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/10-11-12-social-studies-bc-first-peoples-indigenous-studies-first-peoples-perspectives-on-gender/</loc>
-		<lastmod>2025-03-11T18:21:02+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/learning-module-curriculum-resources/</loc>
-		<lastmod>2025-03-12T22:16:14+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/common-questions-about-sogi-in-schools-for-educators/</loc>
-		<lastmod>2025-04-10T21:16:24+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/04/English_Common-Qs-about-SOGI-in-Schools-Educators.png</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>/resource/questions-frequentes-sur-losig-a-lecole-pour-le-personnel-scolaire/</loc>
-		<lastmod>2025-04-10T21:32:38+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/04/FR-Questions-frequentes-sur-lOSIG-a-lecole-personnel-scolaire.png</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>/resource/8e-a-la-12e-annee-pourquoi-cest-tellement-gai-est-inapproprie/</loc>
-		<lastmod>2025-04-11T19:24:13+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/8-12-why-thats-so-gay-is-not-okay/</loc>
-		<lastmod>2025-04-11T19:24:22+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/presentation-pour-les-parents-sur-losig-a-lecole/</loc>
-		<lastmod>2025-04-11T19:44:06+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/parent-presentation-about-sogi-in-schools/</loc>
-		<lastmod>2025-04-11T19:44:54+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/10-elements-cles-pour-les-politiques-et-les-procedures/</loc>
-		<lastmod>2025-04-11T19:48:34+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/3-conseils-pour-un-developpement-efficace/</loc>
-		<lastmod>2025-04-11T19:50:14+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/creating-sogi-inclusive-libraries/</loc>
-		<lastmod>2025-04-30T20:54:01+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/clip-dapprentissage-survol-de-sogi-123/</loc>
-		<lastmod>2025-05-01T20:59:28+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/learning-burst-sogi-123-overview/</loc>
-		<lastmod>2025-05-01T20:59:42+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/rafale-dapprentissage-presentation-de-sogi-123-en-alberta/</loc>
-		<lastmod>2025-05-01T21:02:00+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/rafale-dapprentissage-le-reseau-pedagogique-sogi/</loc>
-		<lastmod>2025-05-01T21:03:05+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/rafale-dapprentissage-questions-et-reponses-sur-losig/</loc>
-		<lastmod>2025-05-01T21:03:53+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/rafale-dapprentissage-ressources-pour-la-salle-de-classe-sogi-3/</loc>
-		<lastmod>2025-05-01T21:07:05+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/rafale-dapprentissage-environnements-inclusifs-sogi-2/</loc>
-		<lastmod>2025-05-01T21:08:50+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/rafale-dapprentissage-politiques-et-procedures-sogi-1/</loc>
-		<lastmod>2025-05-01T21:10:12+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/module-dapprentissage-le-leadership-en-matiere-dosig/</loc>
-		<lastmod>2025-05-01T21:12:08+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/module-dapprentissage-ressources-pedagogiques/</loc>
-		<lastmod>2025-05-01T21:12:08+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/module-dapprentissage-questions-et-reponses-sur-losig/</loc>
-		<lastmod>2025-05-01T21:13:00+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/module-dapprentissage-environnements-inclusifs/</loc>
-		<lastmod>2025-05-01T21:13:00+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/learning-burst-sogi-1-policies-and-procedures/</loc>
-		<lastmod>2025-05-01T21:15:19+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/learning-burst-sogi-2-inclusive-environments/</loc>
-		<lastmod>2025-05-01T21:15:19+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/learning-burst-sogi-3-classroom-resources/</loc>
-		<lastmod>2025-05-01T21:15:19+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/learning-burst-sogi-qa/</loc>
-		<lastmod>2025-05-01T21:15:19+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/learning-burst-sogi-educator-network/</loc>
-		<lastmod>2025-05-01T21:15:19+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/introduction-to-sogi-123-in-alberta/</loc>
-		<lastmod>2025-05-01T21:15:19+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/module-dapprentissage-osig-autochtonite/</loc>
-		<lastmod>2025-05-01T21:20:57+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/ways-to-celebrate-sogi/</loc>
-		<lastmod>2025-05-09T18:43:32+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/facons-de-celebrer-losig/</loc>
-		<lastmod>2025-05-09T18:48:32+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/sogi-inclusive-checklist/</loc>
-		<lastmod>2025-09-03T15:13:33+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/liste-de-controle-pour-une-classe-inclusive-en-osig/</loc>
-		<lastmod>2025-09-03T15:15:07+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/presenter-les-options/</loc>
-		<lastmod>2025-11-25T19:27:48+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/safeguarding-sogi-in-schools/</loc>
-		<lastmod>2026-01-06T22:51:40+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/preserver-losig-a-lecole/</loc>
-		<lastmod>2026-01-06T23:07:32+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/confronting-and-preventing-hate-in-canadian-schools/</loc>
-		<lastmod>2026-01-22T18:28:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/combattre-et-prevenir-la-haine-dans-les-ecoles-canadiennes/</loc>
-		<lastmod>2026-01-22T18:34:53+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/pink-shirt-day/</loc>
-		<lastmod>2026-02-02T18:13:38+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/resultats-de-la-recherche-losig-dans-le-domaine-de-leducation/</loc>
-		<lastmod>2026-02-18T19:12:20+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/research-findings-sogi-in-education/</loc>
-		<lastmod>2026-02-18T19:16:56+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/navigating-complex-conversations/</loc>
-		<lastmod>2026-04-23T21:26:03+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/04/Navigating-Complex-Conversations-En.png</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>/resource/gerer-les-conversations-difficiles/</loc>
-		<lastmod>2026-04-23T21:57:15+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2026/04/Gerer-les-conversations-difficiles-FR.png</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>/resource/all-school-communities-can-celebrate-pride/</loc>
-		<lastmod>2026-05-25T20:39:22+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/education-amendment-act-2024-de-lalberta/</loc>
-		<lastmod>2026-06-01T17:16:31+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/toutes-les-communautes-scolaires-peuvent-celebrer-la-fierte/</loc>
-		<lastmod>2026-06-03T18:47:25+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/questions-frequentes-sur-losig-a-lecole-pour-les-parents-et-les-adultes-de-confiance/</loc>
-		<lastmod>2026-07-07T22:43:28+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/04/Copy-of-Common-Questions-About-SOGI-in-Schools-1-PAGER-2.png</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>/resource/affiches-imprimables/</loc>
-		<lastmod>2026-09-01T22:41:24+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/printable-posters/</loc>
-		<lastmod>2026-09-04T20:01:48+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/albertas-education-amendment-act-2024/</loc>
-		<lastmod>2026-09-21T21:28:06+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resource/common-questions-about-sogi-in-schools-for-parents-caregivers/</loc>
-		<lastmod>2026-09-21T21:39:11+00:00</lastmod>
-		<image:image>
-			<image:loc>/wp-content/uploads/2025/03/Copy-of-Common-Questions-About-SOGI-in-Schools-1-PAGER.png</image:loc>
-		</image:image>
-	</url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sogi123archive.org/resource/10-11-12-science-life-sciences-biology-anatomy-and-physiology-intersex-biology/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/10-11-12-social-studies-bc-first-peoples-indigenous-studies-first-peoples-perspectives-on-gender/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/sciences-humaines-etudes-autochtones-10e-a-la-12e-annee-perspective-des-premiers-peuples-sur-le-genre/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/10-11-12-social-studies-bc-first-peoples-indigenous-studies-first-peoples-perspectives-on-gender/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/10-11-12-social-studies-bc-first-peoples-indigenous-studies-first-peoples-perspectives-on-gender/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/10-elements-cles-pour-les-politiques-et-les-procedures/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/10-elements-cles-pour-les-politiques-et-les-procedures/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/10-key-components-for-policies-and-procedures/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/10-key-components-for-policies-and-procedures/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/10-key-components-for-policies-and-procedures/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/10-elements-cles-pour-les-politiques-et-les-procedures/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/10-key-components-for-policies-and-procedures/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/10-key-components-for-policies-and-procedures/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/2-3-4-5-english-language-arts-phe-questioning-gender-expectations/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/anglais-education-physique-et-sante-2e-a-la-5e-annee-remettre-en-question-les-attentes-par-rapport-au-genre/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/2-3-4-5-english-language-arts-phe-questioning-gender-expectations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/2-3-4-5-english-language-arts-phe-questioning-gender-expectations/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/2-3-english-language-arts-phe-gender-identity/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/2e-et-3e-annee-anglais-education-physique-et-sante-eps-identite-de-genre/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/2-3-english-language-arts-phe-gender-identity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/2-3-english-language-arts-phe-gender-identity/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/2e-et-3e-annee-anglais-education-physique-et-sante-eps-identite-de-genre/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/2e-et-3e-annee-anglais-education-physique-et-sante-eps-identite-de-genre/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/2-3-english-language-arts-phe-gender-identity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/2-3-english-language-arts-phe-gender-identity/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/3-conseils-pour-un-developpement-efficace/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/3-conseils-pour-un-developpement-efficace/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/3-tips-for-effective-development/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/3-tips-for-effective-development/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/3-etapes-pour-lancer-votre-propre-reseau-deducateurs-et-deducatrices-sogi/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/3-etapes-pour-lancer-votre-propre-reseau-deducateurs-et-deducatrices-sogi/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/3-steps-for-starting-your-own-sogi-educator-network/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/3-steps-for-starting-your-own-sogi-educator-network/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/3-pratiques-simples-a-ajouter-a-votre-enseignement-des-aujourdhui/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/3-pratiques-simples-a-ajouter-a-votre-enseignement-des-aujourdhui/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/3-simple-practices-to-add-to-your-teaching-today/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/3-simple-practices-to-add-to-your-teaching-today/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/3-simple-practices-to-add-to-your-teaching-today/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/3-pratiques-simples-a-ajouter-a-votre-enseignement-des-aujourdhui/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/3-simple-practices-to-add-to-your-teaching-today/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/3-simple-practices-to-add-to-your-teaching-today/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/3-steps-for-starting-your-own-sogi-educator-network/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/3-etapes-pour-lancer-votre-propre-reseau-deducateurs-et-deducatrices-sogi/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/3-steps-for-starting-your-own-sogi-educator-network/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/3-steps-for-starting-your-own-sogi-educator-network/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/3-tips-for-effective-development/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/3-conseils-pour-un-developpement-efficace/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/3-tips-for-effective-development/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/3-tips-for-effective-development/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/4-5-physical-and-health-education-gender-identity-media-and-stereotypes/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/education-physique-et-sante-4e-et-5e-annee-identite-de-genre-medias-et-stereotypes/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/4-5-physical-and-health-education-gender-identity-media-and-stereotypes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/4-5-physical-and-health-education-gender-identity-media-and-stereotypes/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/4-9-english-language-arts-exploring-phobias/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/5-6-7-arts-phe-gender-stereotypes-and-bullying/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/art-education-physique-et-sante-5e-a-la-7e-annee-stereotypes-de-genre-et-harcelement/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/5-6-7-arts-phe-gender-stereotypes-and-bullying/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/5-6-7-arts-phe-gender-stereotypes-and-bullying/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/5-6-7-english-language-arts-arts-education-gender-and-diversity/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/5-6-7-social-studies-lgbtq-human-rights/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/sciences-humaines-5e-a-la-7e-annee-droits-des-personnes-lgbtq/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/5-6-7-social-studies-lgbtq-human-rights/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/5-6-7-social-studies-lgbtq-human-rights/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/6-7-phe-english-language-arts-gender-and-appearance-in-media/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/eps-anglais-6e-et-7e-annee-le-genre-et-sa-representation-dans-les-medias/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/6-7-phe-english-language-arts-gender-and-appearance-in-media/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/6-7-phe-english-language-arts-gender-and-appearance-in-media/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/8-12-english-language-arts-gender-in-short-stories-and-poetry/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/anglais-8e-a-la-12e-annee-lidentite-de-genre-dans-la-nouvelle-et-la-poesie/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-12-english-language-arts-gender-in-short-stories-and-poetry/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-12-english-language-arts-gender-in-short-stories-and-poetry/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/8-12-why-thats-so-gay-is-not-okay/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/8e-a-la-12e-annee-pourquoi-cest-tellement-gai-est-inapproprie/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-12-why-thats-so-gay-is-not-okay/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-12-why-thats-so-gay-is-not-okay/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/8-9-10-english-language-arts-social-justice-vocabulary/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/8-9-10-langue-anglaise-vocabulaire-de-la-justice-sociale/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-9-10-english-language-arts-social-justice-vocabulary/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-9-10-english-language-arts-social-justice-vocabulary/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/8-9-10-langue-anglaise-vocabulaire-de-la-justice-sociale/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/8-9-10-langue-anglaise-vocabulaire-de-la-justice-sociale/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-9-10-english-language-arts-social-justice-vocabulary/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-9-10-english-language-arts-social-justice-vocabulary/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/8-9-10-physical-and-health-education-10-11-12-social-studies-language-and-terminology/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/eps-8e-a-la-10e-annee-et-sciences-humaines-10e-a-la-12e-annee-langue-et-terminologie/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-9-10-physical-and-health-education-10-11-12-social-studies-language-and-terminology/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-9-10-physical-and-health-education-10-11-12-social-studies-language-and-terminology/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/8-9-english-language-arts-gender-stereotypes-in-literature/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/8e-et-9e-annee-anglais-les-stereotypes-de-genre-dans-la-litterature/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-9-english-language-arts-gender-stereotypes-in-literature/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-9-english-language-arts-gender-stereotypes-in-literature/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/8-9-physical-and-health-education-gender-identity/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/education-physique-et-sante-8e-et-9e-annee-lidentite-de-genre/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-9-physical-and-health-education-gender-identity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-9-physical-and-health-education-gender-identity/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/8-etapes-pour-un-soutien-communautaire-significatif/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/8-etapes-pour-un-soutien-communautaire-significatif/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-steps-to-meaningful-allyship/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-steps-to-meaningful-allyship/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/8-steps-to-meaningful-allyship/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/8-etapes-pour-un-soutien-communautaire-significatif/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-steps-to-meaningful-allyship/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-steps-to-meaningful-allyship/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/8e-a-la-12e-annee-pourquoi-cest-tellement-gai-est-inapproprie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/8e-a-la-12e-annee-pourquoi-cest-tellement-gai-est-inapproprie/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-12-why-thats-so-gay-is-not-okay/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-12-why-thats-so-gay-is-not-okay/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/8e-et-9e-annee-anglais-les-stereotypes-de-genre-dans-la-litterature/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/8e-et-9e-annee-anglais-les-stereotypes-de-genre-dans-la-litterature/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-9-english-language-arts-gender-stereotypes-in-literature/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-9-english-language-arts-gender-stereotypes-in-literature/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/affiches-imprimables/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/affiches-imprimables/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/printable-posters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/printable-posters/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/albertas-education-amendment-act-2024/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/education-amendment-act-2024-de-lalberta/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/albertas-education-amendment-act-2024/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/albertas-education-amendment-act-2024/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/all-school-communities-can-celebrate-pride/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/toutes-les-communautes-scolaires-peuvent-celebrer-la-fierte/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/all-school-communities-can-celebrate-pride/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/all-school-communities-can-celebrate-pride/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/alliances-pour-legalite-des-genres-et-des-sexualites/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/alliances-pour-legalite-des-genres-et-des-sexualites/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/gender-and-sexuality-alliances/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/gender-and-sexuality-alliances/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/anglais-8e-a-la-12e-annee-lidentite-de-genre-dans-la-nouvelle-et-la-poesie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/anglais-8e-a-la-12e-annee-lidentite-de-genre-dans-la-nouvelle-et-la-poesie/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-12-english-language-arts-gender-in-short-stories-and-poetry/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-12-english-language-arts-gender-in-short-stories-and-poetry/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/anglais-education-physique-et-sante-2e-a-la-5e-annee-remettre-en-question-les-attentes-par-rapport-au-genre/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/anglais-education-physique-et-sante-2e-a-la-5e-annee-remettre-en-question-les-attentes-par-rapport-au-genre/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/2-3-4-5-english-language-arts-phe-questioning-gender-expectations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/2-3-4-5-english-language-arts-phe-questioning-gender-expectations/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/art-education-physique-et-sante-5e-a-la-7e-annee-stereotypes-de-genre-et-harcelement/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/art-education-physique-et-sante-5e-a-la-7e-annee-stereotypes-de-genre-et-harcelement/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/5-6-7-arts-phe-gender-stereotypes-and-bullying/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/5-6-7-arts-phe-gender-stereotypes-and-bullying/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/choisir-des-ressources-osig-inclusives/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/choisir-des-ressources-osig-inclusives/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/selecting-sogi-inclusive-resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/selecting-sogi-inclusive-resources/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/clip-dapprentissage-survol-de-sogi-123/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/clip-dapprentissage-survol-de-sogi-123/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-123-overview/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-123-overview/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/combattre-et-prevenir-la-haine-dans-les-ecoles-canadiennes/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/combattre-et-prevenir-la-haine-dans-les-ecoles-canadiennes/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/confronting-and-preventing-hate-in-canadian-schools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/confronting-and-preventing-hate-in-canadian-schools/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/comment-apprendre-de-ses-erreurs/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-apprendre-de-ses-erreurs/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/how-to-learn-from-making-mistakes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/how-to-learn-from-making-mistakes/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/comment-celebrer-la-fierte/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-celebrer-la-fierte/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/ways-to-celebrate-pride/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/ways-to-celebrate-pride/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/comment-effectuer-une-verif-sogi-en-5-etapes/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-effectuer-une-verif-sogi-en-5-etapes/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/how-to-do-a-5-step-sogi-scan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/how-to-do-a-5-step-sogi-scan/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/comment-faire-de-votre-affichage-arc-en-ciel-un-element-qui-a-un-impact/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-faire-de-votre-affichage-arc-en-ciel-un-element-qui-a-un-impact/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/how-to-make-your-rainbow-display-a-game-changer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/how-to-make-your-rainbow-display-a-game-changer/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/comment-personnaliser-les-ressources-sogi-123-pour-votre-salle-de-classe/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-personnaliser-les-ressources-sogi-123-pour-votre-salle-de-classe/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/how-to-customize-sogi-1-2-3-resources-for-your-classroom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/how-to-customize-sogi-1-2-3-resources-for-your-classroom/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/comment-rendre-chaque-lecon-osig-inclusive/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-rendre-chaque-lecon-osig-inclusive/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/make-every-lesson-sogi-inclusive/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/make-every-lesson-sogi-inclusive/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/common-questions-about-sogi-in-schools-for-educators/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/questions-frequentes-sur-losig-a-lecole-pour-le-personnel-scolaire/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/common-questions-about-sogi-in-schools-for-educators/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/common-questions-about-sogi-in-schools-for-educators/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/common-questions-about-sogi-in-schools-for-parents-caregivers/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/questions-frequentes-sur-losig-a-lecole-pour-les-parents-et-les-adultes-de-confiance/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/common-questions-about-sogi-in-schools-for-parents-caregivers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/common-questions-about-sogi-in-schools-for-parents-caregivers/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/confronting-and-preventing-hate-in-canadian-schools/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/combattre-et-prevenir-la-haine-dans-les-ecoles-canadiennes/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/confronting-and-preventing-hate-in-canadian-schools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/confronting-and-preventing-hate-in-canadian-schools/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/creating-an-effective-sogi-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/creer-une-politique-osig-efficace/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/creating-an-effective-sogi-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/creating-an-effective-sogi-policy/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/creating-sogi-inclusive-libraries/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/creer-une-bibliotheque-inclusive-en-matiere-dosig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/creating-sogi-inclusive-libraries/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/creating-sogi-inclusive-libraries/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/creer-une-bibliotheque-inclusive-en-matiere-dosig/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/creer-une-bibliotheque-inclusive-en-matiere-dosig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/creating-sogi-inclusive-libraries/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/creating-sogi-inclusive-libraries/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/creer-une-politique-osig-efficace/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/creer-une-politique-osig-efficace/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/creating-an-effective-sogi-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/creating-an-effective-sogi-policy/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/education-amendment-act-2024-de-lalberta/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/education-amendment-act-2024-de-lalberta/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/albertas-education-amendment-act-2024/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/albertas-education-amendment-act-2024/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/education-physique-et-sante-4e-et-5e-annee-identite-de-genre-medias-et-stereotypes/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/education-physique-et-sante-4e-et-5e-annee-identite-de-genre-medias-et-stereotypes/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/4-5-physical-and-health-education-gender-identity-media-and-stereotypes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/4-5-physical-and-health-education-gender-identity-media-and-stereotypes/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/education-physique-et-sante-8e-et-9e-annee-lidentite-de-genre/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/education-physique-et-sante-8e-et-9e-annee-lidentite-de-genre/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-9-physical-and-health-education-gender-identity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-9-physical-and-health-education-gender-identity/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/elementary-lesson-plans/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/plans-de-cours-pour-le-primaire/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/elementary-lesson-plans/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/elementary-lesson-plans/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/encourager-le-soutien-familial/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/encourager-le-soutien-familial/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/nurturing-supportive-families/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/nurturing-supportive-families/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/engaging-parents-from-the-start/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/impliquer-les-parents-des-le-debut/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/engaging-parents-from-the-start/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/engaging-parents-from-the-start/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/eps-8e-a-la-10e-annee-et-sciences-humaines-10e-a-la-12e-annee-langue-et-terminologie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/eps-8e-a-la-10e-annee-et-sciences-humaines-10e-a-la-12e-annee-langue-et-terminologie/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/8-9-10-physical-and-health-education-10-11-12-social-studies-language-and-terminology/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/8-9-10-physical-and-health-education-10-11-12-social-studies-language-and-terminology/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/eps-anglais-6e-et-7e-annee-le-genre-et-sa-representation-dans-les-medias/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/eps-anglais-6e-et-7e-annee-le-genre-et-sa-representation-dans-les-medias/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/6-7-phe-english-language-arts-gender-and-appearance-in-media/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/6-7-phe-english-language-arts-gender-and-appearance-in-media/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/facons-de-celebrer-losig/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/facons-de-celebrer-losig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/ways-to-celebrate-sogi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/ways-to-celebrate-sogi/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/gender-and-sexuality-alliances/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/alliances-pour-legalite-des-genres-et-des-sexualites/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/gender-and-sexuality-alliances/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/gender-and-sexuality-alliances/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/gender-equity-in-the-classroom-podcast/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/gerer-les-conversations-difficiles/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/gerer-les-conversations-difficiles/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/navigating-complex-conversations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/navigating-complex-conversations/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/hello-my-name-is-changing/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/salut-mon-nouveau-nom-est/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/hello-my-name-is-changing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/hello-my-name-is-changing/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/how-to-customize-sogi-1-2-3-resources-for-your-classroom/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-personnaliser-les-ressources-sogi-123-pour-votre-salle-de-classe/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/how-to-customize-sogi-1-2-3-resources-for-your-classroom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/how-to-customize-sogi-1-2-3-resources-for-your-classroom/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/how-to-do-a-5-step-sogi-scan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-effectuer-une-verif-sogi-en-5-etapes/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/how-to-do-a-5-step-sogi-scan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/how-to-do-a-5-step-sogi-scan/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/how-to-learn-from-making-mistakes/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-apprendre-de-ses-erreurs/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/how-to-learn-from-making-mistakes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/how-to-learn-from-making-mistakes/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/how-to-make-your-rainbow-display-a-game-changer/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-faire-de-votre-affichage-arc-en-ciel-un-element-qui-a-un-impact/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/how-to-make-your-rainbow-display-a-game-changer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/how-to-make-your-rainbow-display-a-game-changer/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/impliquer-les-parents-des-le-debut/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/impliquer-les-parents-des-le-debut/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/engaging-parents-from-the-start/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/engaging-parents-from-the-start/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/intersectionality-is-for-everyone/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/lintersectionnalite-est-pour-tout-le-monde/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/intersectionality-is-for-everyone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/intersectionality-is-for-everyone/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/introduction-to-sogi-123-in-alberta/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-presentation-de-sogi-123-en-alberta/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/introduction-to-sogi-123-in-alberta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/introduction-to-sogi-123-in-alberta/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/k-1-2-3-english-language-arts-social-studies-phe-pronouns/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/k-1-2-english-language-arts-gender-identity-and-friendship/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/k-1-social-studies-phe-family-diversity/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/maternelle-et-1re-annee-sciences-humaines-et-sociales-et-education-physique-et-sante-la-diversite-familiale/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/k-1-social-studies-phe-family-diversity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/k-1-social-studies-phe-family-diversity/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/k-1-social-studies-phe-name-calling/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/maternelle-a-la-1re-annee-sciences-humaines-et-sociales-et-education-physique-et-sante-les-injures/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/k-1-social-studies-phe-name-calling/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/k-1-social-studies-phe-name-calling/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/k-4-english-language-arts-2slgbtq-families/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/k-4-english-language-arts-arts-education-gender-and-labels/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/learning-burst-sogi-1-policies-and-procedures/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-politiques-et-procedures-sogi-1/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-1-policies-and-procedures/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-1-policies-and-procedures/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/learning-burst-sogi-123-overview/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/clip-dapprentissage-survol-de-sogi-123/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-123-overview/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-123-overview/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/learning-burst-sogi-2-inclusive-environments/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-environnements-inclusifs-sogi-2/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-2-inclusive-environments/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-2-inclusive-environments/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/learning-burst-sogi-3-classroom-resources/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-ressources-pour-la-salle-de-classe-sogi-3/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-3-classroom-resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-3-classroom-resources/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/learning-burst-sogi-educator-network/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-le-reseau-pedagogique-sogi/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-educator-network/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-educator-network/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/learning-burst-sogi-qa/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-questions-et-reponses-sur-losig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-qa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-qa/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/learning-module-curriculum-resources/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-ressources-pedagogiques/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-module-curriculum-resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-module-curriculum-resources/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/learning-module-inclusive-environments/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-environnements-inclusifs/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-module-inclusive-environments/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-module-inclusive-environments/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/learning-module-sogi-indigeneity/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-osig-autochtonite/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-module-sogi-indigeneity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-module-sogi-indigeneity/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/learning-module-sogi-intersectionality/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-losig-et-lintersectionnalite/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-module-sogi-intersectionality/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-module-sogi-intersectionality/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/learning-module-sogi-qa/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-questions-et-reponses-sur-losig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-module-sogi-qa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-module-sogi-qa/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/les-astuces-pour-une-mise-en-oeuvre-efficace/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/les-astuces-pour-une-mise-en-oeuvre-efficace/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/top-tips-for-effective-implementation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/top-tips-for-effective-implementation/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/lintersectionnalite-est-pour-tout-le-monde/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/lintersectionnalite-est-pour-tout-le-monde/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/intersectionality-is-for-everyone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/intersectionality-is-for-everyone/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/liste-de-controle-pour-une-classe-inclusive-en-osig/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/liste-de-controle-pour-une-classe-inclusive-en-osig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/sogi-inclusive-checklist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/sogi-inclusive-checklist/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/make-every-lesson-sogi-inclusive/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-rendre-chaque-lecon-osig-inclusive/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/make-every-lesson-sogi-inclusive/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/make-every-lesson-sogi-inclusive/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/maternelle-a-la-1re-annee-sciences-humaines-et-sociales-et-education-physique-et-sante-les-injures/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/maternelle-a-la-1re-annee-sciences-humaines-et-sociales-et-education-physique-et-sante-les-injures/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/k-1-social-studies-phe-name-calling/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/k-1-social-studies-phe-name-calling/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/maternelle-et-1re-annee-sciences-humaines-et-sociales-et-education-physique-et-sante-la-diversite-familiale/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/maternelle-et-1re-annee-sciences-humaines-et-sociales-et-education-physique-et-sante-la-diversite-familiale/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/k-1-social-studies-phe-family-diversity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/k-1-social-studies-phe-family-diversity/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/module-dapprentissage-environnements-inclusifs/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-environnements-inclusifs/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-module-inclusive-environments/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-module-inclusive-environments/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/module-dapprentissage-le-leadership-en-matiere-dosig/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-le-leadership-en-matiere-dosig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/sogi-leadership/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/sogi-leadership/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/module-dapprentissage-losig-et-lintersectionnalite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-losig-et-lintersectionnalite/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-module-sogi-intersectionality/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-module-sogi-intersectionality/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/module-dapprentissage-osig-autochtonite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-osig-autochtonite/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-module-sogi-indigeneity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-module-sogi-indigeneity/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/module-dapprentissage-questions-et-reponses-sur-losig/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-questions-et-reponses-sur-losig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-module-sogi-qa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-module-sogi-qa/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/module-dapprentissage-ressources-pedagogiques/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-ressources-pedagogiques/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-module-curriculum-resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-module-curriculum-resources/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/name-change-tool/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/outil-de-changement-de-prenom/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/name-change-tool/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/name-change-tool/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/navigating-complex-conversations/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/gerer-les-conversations-difficiles/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/navigating-complex-conversations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/navigating-complex-conversations/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/nurturing-supportive-families/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/encourager-le-soutien-familial/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/nurturing-supportive-families/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/nurturing-supportive-families/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/one-example-of-an-inclusive-change-room/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/un-exemple-de-vestiaire-inclusif/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/one-example-of-an-inclusive-change-room/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/one-example-of-an-inclusive-change-room/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/outil-de-changement-de-prenom/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/outil-de-changement-de-prenom/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/name-change-tool/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/name-change-tool/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/parent-presentation-about-sogi-in-schools/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/presentation-pour-les-parents-sur-losig-a-lecole/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/parent-presentation-about-sogi-in-schools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/parent-presentation-about-sogi-in-schools/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/participation-des-eleves-au-developpement-professionnel/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/participation-des-eleves-au-developpement-professionnel/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/student-involvement-in-ongoing-learning/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/student-involvement-in-ongoing-learning/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/pink-shirt-day/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/plans-de-cours-pour-le-primaire/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/plans-de-cours-pour-le-primaire/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/elementary-lesson-plans/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/elementary-lesson-plans/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/presentation-pour-les-parents-sur-losig-a-lecole/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/presentation-pour-les-parents-sur-losig-a-lecole/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/parent-presentation-about-sogi-in-schools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/parent-presentation-about-sogi-in-schools/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/presenter-les-options/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/presenter-les-options/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/sharing-what-is-possible/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/sharing-what-is-possible/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/preserver-losig-a-lecole/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/preserver-losig-a-lecole/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/safeguarding-sogi-in-schools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/safeguarding-sogi-in-schools/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/printable-posters/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/affiches-imprimables/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/printable-posters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/printable-posters/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/qa-on-inclusive-bathrooms/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/questions-et-reponses-sur-les-salles-de-bains-inclusives/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/qa-on-inclusive-bathrooms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/qa-on-inclusive-bathrooms/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/quand-un-jeune-partage-sa-sortie-du-placard-avec-vous/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/quand-un-jeune-partage-sa-sortie-du-placard-avec-vous/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/when-a-student-comes-out-to-you/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/when-a-student-comes-out-to-you/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/questions-et-reponses-sur-les-salles-de-bains-inclusives/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/questions-et-reponses-sur-les-salles-de-bains-inclusives/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/qa-on-inclusive-bathrooms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/qa-on-inclusive-bathrooms/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/questions-frequentes-sur-losig-a-lecole-pour-le-personnel-scolaire/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/questions-frequentes-sur-losig-a-lecole-pour-le-personnel-scolaire/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/common-questions-about-sogi-in-schools-for-educators/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/common-questions-about-sogi-in-schools-for-educators/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/questions-frequentes-sur-losig-a-lecole-pour-les-parents-et-les-adultes-de-confiance/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/questions-frequentes-sur-losig-a-lecole-pour-les-parents-et-les-adultes-de-confiance/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/common-questions-about-sogi-in-schools-for-parents-caregivers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/common-questions-about-sogi-in-schools-for-parents-caregivers/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/rafale-dapprentissage-environnements-inclusifs-sogi-2/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-environnements-inclusifs-sogi-2/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-2-inclusive-environments/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-2-inclusive-environments/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/rafale-dapprentissage-le-reseau-pedagogique-sogi/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-le-reseau-pedagogique-sogi/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-educator-network/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-educator-network/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/rafale-dapprentissage-politiques-et-procedures-sogi-1/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-politiques-et-procedures-sogi-1/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-1-policies-and-procedures/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-1-policies-and-procedures/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/rafale-dapprentissage-presentation-de-sogi-123-en-alberta/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-presentation-de-sogi-123-en-alberta/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/introduction-to-sogi-123-in-alberta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/introduction-to-sogi-123-in-alberta/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/rafale-dapprentissage-questions-et-reponses-sur-losig/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-questions-et-reponses-sur-losig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-qa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-qa/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/rafale-dapprentissage-ressources-pour-la-salle-de-classe-sogi-3/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/rafale-dapprentissage-ressources-pour-la-salle-de-classe-sogi-3/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/learning-burst-sogi-3-classroom-resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/learning-burst-sogi-3-classroom-resources/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/research-findings-sogi-in-education/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/resultats-de-la-recherche-losig-dans-le-domaine-de-leducation/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/research-findings-sogi-in-education/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/research-findings-sogi-in-education/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/resultats-de-la-recherche-losig-dans-le-domaine-de-leducation/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/resultats-de-la-recherche-losig-dans-le-domaine-de-leducation/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/research-findings-sogi-in-education/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/research-findings-sogi-in-education/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/safeguarding-sogi-in-schools/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/preserver-losig-a-lecole/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/safeguarding-sogi-in-schools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/safeguarding-sogi-in-schools/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/salut-mon-nouveau-nom-est/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/salut-mon-nouveau-nom-est/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/hello-my-name-is-changing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/hello-my-name-is-changing/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/sciences-humaines-5e-a-la-7e-annee-droits-des-personnes-lgbtq/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/sciences-humaines-5e-a-la-7e-annee-droits-des-personnes-lgbtq/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/5-6-7-social-studies-lgbtq-human-rights/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/5-6-7-social-studies-lgbtq-human-rights/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/sciences-humaines-etudes-autochtones-10e-a-la-12e-annee-perspective-des-premiers-peuples-sur-le-genre/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/sciences-humaines-etudes-autochtones-10e-a-la-12e-annee-perspective-des-premiers-peuples-sur-le-genre/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/10-11-12-social-studies-bc-first-peoples-indigenous-studies-first-peoples-perspectives-on-gender/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/10-11-12-social-studies-bc-first-peoples-indigenous-studies-first-peoples-perspectives-on-gender/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/selecting-sogi-inclusive-resources/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/choisir-des-ressources-osig-inclusives/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/selecting-sogi-inclusive-resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/selecting-sogi-inclusive-resources/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/sharing-what-is-possible/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/presenter-les-options/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/sharing-what-is-possible/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/sharing-what-is-possible/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/sogi-inclusive-checklist/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/liste-de-controle-pour-une-classe-inclusive-en-osig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/sogi-inclusive-checklist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/sogi-inclusive-checklist/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/sogi-inclusive-resource-guide/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/sogi-leadership/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/module-dapprentissage-le-leadership-en-matiere-dosig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/sogi-leadership/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/sogi-leadership/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/student-involvement-in-ongoing-learning/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/participation-des-eleves-au-developpement-professionnel/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/student-involvement-in-ongoing-learning/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/student-involvement-in-ongoing-learning/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/three-creative-ways-to-approach-ongoing-learning/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/trois-facons-creatives-daborder-le-developpement-professionnel/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/three-creative-ways-to-approach-ongoing-learning/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/three-creative-ways-to-approach-ongoing-learning/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/top-tips-for-effective-implementation/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/les-astuces-pour-une-mise-en-oeuvre-efficace/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/top-tips-for-effective-implementation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/top-tips-for-effective-implementation/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/toutes-les-communautes-scolaires-peuvent-celebrer-la-fierte/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/toutes-les-communautes-scolaires-peuvent-celebrer-la-fierte/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/all-school-communities-can-celebrate-pride/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/all-school-communities-can-celebrate-pride/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/trois-facons-creatives-daborder-le-developpement-professionnel/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/trois-facons-creatives-daborder-le-developpement-professionnel/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/three-creative-ways-to-approach-ongoing-learning/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/three-creative-ways-to-approach-ongoing-learning/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/two-spirit-belonging-in-sogi-inclusive-frameworks/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/un-exemple-de-vestiaire-inclusif/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/un-exemple-de-vestiaire-inclusif/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/one-example-of-an-inclusive-change-room/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/one-example-of-an-inclusive-change-room/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/ways-to-celebrate-pride/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/comment-celebrer-la-fierte/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/ways-to-celebrate-pride/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/ways-to-celebrate-pride/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/ways-to-celebrate-sogi/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/facons-de-celebrer-losig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/ways-to-celebrate-sogi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/ways-to-celebrate-sogi/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resource/when-a-student-comes-out-to-you/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resource/quand-un-jeune-partage-sa-sortie-du-placard-avec-vous/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resource/when-a-student-comes-out-to-you/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resource/when-a-student-comes-out-to-you/" />
+  </url>
 </urlset>
-<!-- XML Sitemap generated by Yoast SEO -->

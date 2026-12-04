@@ -10,8 +10,12 @@
     data: {results: null, older: null, newer: null}
   });
   const heading = document.querySelector('.hero h1');
-  heading.textContent += term;
-  document.title = heading.textContent + ' - SOGI 123';
+  if (term) {
+    heading.textContent = lang === 'fr' ? 'Résultats pour « ' + term + ' »' : 'Results for “' + term + '”';
+    const archiveName = document.querySelector('meta[property="og:site_name"]')?.content
+      || (lang === 'fr' ? 'Archives SOGI 123' : 'SOGI 123 Archive');
+    document.title = heading.textContent + ' | ' + archiveName;
+  }
   document.querySelectorAll('input[name="s"]').forEach(field => { field.value = term; });
   for (const option of document.querySelectorAll('.pll-switcher-select option')) {
     option.value = '/_archive/search/' + option.lang.slice(0, 2) + '/?s=' + encodeURIComponent(term);

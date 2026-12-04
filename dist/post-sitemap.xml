@@ -1,88 +1,126 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="/wp-content/plugins/wordpress-seo/css/main-sitemap.xsl"?>
-<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-	<url>
-		<loc>/resurgence-bispirituelle-autochtoniser-les-cadres-dinclusion-de-losig/</loc>
-		<lastmod>2024-12-13T18:09:49+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/vers-de-nouveaux-horizons-sogi-123-dans-le-canada-atlantique/</loc>
-		<lastmod>2025-03-25T15:51:26+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/dialogue-dans-les-prairies/</loc>
-		<lastmod>2025-03-25T15:51:26+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/leducation-inclusive-dans-le-yukon/</loc>
-		<lastmod>2025-03-25T15:51:26+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/faire-prevaloir-la-fierte-reflexions-apres-le-sommet-pedagogique-2023-de-sogi-en-colombie-britannique/</loc>
-		<lastmod>2025-03-25T15:51:26+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/prevailing-pride-reflecting-on-the-2023-bc-sogi-educator-summit/</loc>
-		<lastmod>2025-03-25T15:51:26+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/sogi-inclusive-education-in-the-yukon/</loc>
-		<lastmod>2025-03-25T15:51:26+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/new-shorelines-sogi-123-in-atlantic-canada/</loc>
-		<lastmod>2025-03-25T15:51:26+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/dialogue-across-the-prairies/</loc>
-		<lastmod>2025-03-25T15:51:26+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/two-spirit-resurgence-indigenizing-sogi-inclusive-frameworks/</loc>
-		<lastmod>2025-03-26T05:09:02+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/2025-year-in-review/</loc>
-		<lastmod>2026-01-27T18:59:16+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/ubc-evaluation-of-sogi-123-in-bc-schools/</loc>
-		<lastmod>2026-02-03T19:32:11+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/supporting-professional-development-in-alberta/</loc>
-		<lastmod>2026-02-04T16:44:00+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/student-leadership-in-action/</loc>
-		<lastmod>2026-02-04T16:46:23+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/le-leadership-etudiant-en-action/</loc>
-		<lastmod>2026-02-04T16:48:27+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/evaluation-par-lubc-du-programme-sogi-123-dans-les-ecoles-de-la-colombie-britannique/</loc>
-		<lastmod>2026-06-05T14:33:51+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/soutenir-le-developpement-professionnel-en-alberta/</loc>
-		<lastmod>2026-06-05T14:34:59+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/sogi-123-2024-year-in-review/</loc>
-		<lastmod>2026-06-05T14:37:20+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/bilan-de-lannee-2025/</loc>
-		<lastmod>2026-06-05T15:27:32+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/bilan-de-lannee-2024/</loc>
-		<lastmod>2026-06-05T15:30:15+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/an-update-on-sogi-123/</loc>
-		<lastmod>2026-09-29T17:14:02+00:00</lastmod>
-	</url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sogi123archive.org/2025-year-in-review/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/bilan-de-lannee-2025/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/2025-year-in-review/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/2025-year-in-review/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/an-update-on-sogi-123/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/bilan-de-lannee-2024/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/bilan-de-lannee-2024/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/sogi-123-2024-year-in-review/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/sogi-123-2024-year-in-review/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/bilan-de-lannee-2025/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/bilan-de-lannee-2025/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/2025-year-in-review/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/2025-year-in-review/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/dialogue-across-the-prairies/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/dialogue-dans-les-prairies/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/dialogue-across-the-prairies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/dialogue-across-the-prairies/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/dialogue-dans-les-prairies/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/dialogue-dans-les-prairies/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/dialogue-across-the-prairies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/dialogue-across-the-prairies/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/evaluation-par-lubc-du-programme-sogi-123-dans-les-ecoles-de-la-colombie-britannique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/evaluation-par-lubc-du-programme-sogi-123-dans-les-ecoles-de-la-colombie-britannique/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/ubc-evaluation-of-sogi-123-in-bc-schools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/ubc-evaluation-of-sogi-123-in-bc-schools/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/faire-prevaloir-la-fierte-reflexions-apres-le-sommet-pedagogique-2023-de-sogi-en-colombie-britannique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/faire-prevaloir-la-fierte-reflexions-apres-le-sommet-pedagogique-2023-de-sogi-en-colombie-britannique/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/prevailing-pride-reflecting-on-the-2023-bc-sogi-educator-summit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/prevailing-pride-reflecting-on-the-2023-bc-sogi-educator-summit/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/le-leadership-etudiant-en-action/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/le-leadership-etudiant-en-action/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/student-leadership-in-action/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/student-leadership-in-action/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/leducation-inclusive-dans-le-yukon/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/leducation-inclusive-dans-le-yukon/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/sogi-inclusive-education-in-the-yukon/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/sogi-inclusive-education-in-the-yukon/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/new-shorelines-sogi-123-in-atlantic-canada/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/vers-de-nouveaux-horizons-sogi-123-dans-le-canada-atlantique/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/new-shorelines-sogi-123-in-atlantic-canada/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/new-shorelines-sogi-123-in-atlantic-canada/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/prevailing-pride-reflecting-on-the-2023-bc-sogi-educator-summit/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/faire-prevaloir-la-fierte-reflexions-apres-le-sommet-pedagogique-2023-de-sogi-en-colombie-britannique/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/prevailing-pride-reflecting-on-the-2023-bc-sogi-educator-summit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/prevailing-pride-reflecting-on-the-2023-bc-sogi-educator-summit/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resurgence-bispirituelle-autochtoniser-les-cadres-dinclusion-de-losig/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resurgence-bispirituelle-autochtoniser-les-cadres-dinclusion-de-losig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/two-spirit-resurgence-indigenizing-sogi-inclusive-frameworks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/two-spirit-resurgence-indigenizing-sogi-inclusive-frameworks/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/sogi-123-2024-year-in-review/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/bilan-de-lannee-2024/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/sogi-123-2024-year-in-review/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/sogi-123-2024-year-in-review/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/sogi-inclusive-education-in-the-yukon/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/leducation-inclusive-dans-le-yukon/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/sogi-inclusive-education-in-the-yukon/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/sogi-inclusive-education-in-the-yukon/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/soutenir-le-developpement-professionnel-en-alberta/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/soutenir-le-developpement-professionnel-en-alberta/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/supporting-professional-development-in-alberta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/supporting-professional-development-in-alberta/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/student-leadership-in-action/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/le-leadership-etudiant-en-action/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/student-leadership-in-action/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/student-leadership-in-action/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/supporting-professional-development-in-alberta/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/soutenir-le-developpement-professionnel-en-alberta/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/supporting-professional-development-in-alberta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/supporting-professional-development-in-alberta/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/two-spirit-resurgence-indigenizing-sogi-inclusive-frameworks/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/resurgence-bispirituelle-autochtoniser-les-cadres-dinclusion-de-losig/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/two-spirit-resurgence-indigenizing-sogi-inclusive-frameworks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/two-spirit-resurgence-indigenizing-sogi-inclusive-frameworks/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/ubc-evaluation-of-sogi-123-in-bc-schools/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/evaluation-par-lubc-du-programme-sogi-123-dans-les-ecoles-de-la-colombie-britannique/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/ubc-evaluation-of-sogi-123-in-bc-schools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/ubc-evaluation-of-sogi-123-in-bc-schools/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/vers-de-nouveaux-horizons-sogi-123-dans-le-canada-atlantique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/vers-de-nouveaux-horizons-sogi-123-dans-le-canada-atlantique/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/new-shorelines-sogi-123-in-atlantic-canada/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/new-shorelines-sogi-123-in-atlantic-canada/" />
+  </url>
 </urlset>
-<!-- XML Sitemap generated by Yoast SEO -->

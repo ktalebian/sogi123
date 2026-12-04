@@ -3,12 +3,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build-worker.mjs"
+    "build": "node scripts/build-worker.mjs",
+    "seo": "python3 scripts/build-catalogue-indexes.py && node scripts/update-seo.mjs",
+    "seo:check": "python3 scripts/build-catalogue-indexes.py --check && node scripts/update-seo.mjs --check"
   },
   "dependencies": {
     "range-parser": "2.0.0"
   },
   "devDependencies": {
+    "cheerio": "1.1.2",
     "esbuild": "0.28.2",
     "mime-types": "3.0.2"
   },

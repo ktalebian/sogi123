@@ -6818,3 +6818,54 @@ html:lang(fr) #resourceApp .ajax-filter-multi {
   outline: 2px solid currentColor;
   outline-offset: 2px;
 }
+
+/* Native indexes keep every catalogue entry accessible with or without filters. */
+.catalogue-index {
+  margin-block: 2.5rem 0;
+  border-block-start: 1px solid #bdb8aa;
+  color: #333;
+  text-align: start;
+}
+.catalogue-index summary {
+  display: list-item;
+  padding-block: 1.3rem;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+.catalogue-index ul {
+  margin-block: 1rem 2rem;
+  padding-inline-start: 2rem;
+}
+.catalogue-index li {
+  margin-block-end: .65rem;
+  break-inside: avoid;
+}
+.catalogue-index li a {
+  color: #402682;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 52rem) {
+  .catalogue-index ul { columns: 2; column-gap: 3rem; }
+}
+@media (scripting: none) {
+  .fade-me { opacity: 1; transform: none; }
+}
+
+/* Keep the original cover framing and use the matching preloaded home photo. */
+.archive-home-hero {
+  background-image: url('/wp-content/uploads/2024/05/sogihero.jpg');
+  background-image: image-set(
+    url('/wp-content/uploads/2024/05/sogihero-1152.webp') type('image/webp'),
+    url('/wp-content/uploads/2024/05/sogihero.jpg') type('image/jpeg')
+  );
+}
+@media (min-width: 800px) {
+  .archive-home-hero {
+    background-image: image-set(
+      url('/wp-content/uploads/2024/05/sogihero-1732.webp') type('image/webp'),
+      url('/wp-content/uploads/2024/05/sogihero.jpg') type('image/jpeg')
+    );
+  }
+}

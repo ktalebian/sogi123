@@ -23,7 +23,8 @@ async function serveFile(request, bucket, file, status) {
   const headers = new Headers({
     'Content-Type': file.mime, 'ETag': etag, 'Accept-Ranges':'bytes',
     'Cache-Control':'private, max-age=0, must-revalidate',
-    'X-Content-Type-Options':'nosniff'
+    'X-Content-Type-Options':'nosniff',
+    'X-Robots-Tag':'noindex, nofollow'
   });
   if (status === 200 && (request.headers.get('If-None-Match') || '').split(',').some(t => t.trim().replace(/^W\//, '') === etag || t.trim() === '*')) {
     return new Response(null, {status:304, headers});

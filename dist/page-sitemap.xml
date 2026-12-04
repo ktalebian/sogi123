@@ -1,136 +1,198 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="/wp-content/plugins/wordpress-seo/css/main-sitemap.xsl"?>
-<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-	<url>
-		<loc>/</loc>
-		<lastmod>2025-05-26T14:40:30+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/our-work/where-we-support/british-columbia/</loc>
-		<lastmod>2024-05-30T19:00:48+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/our-work/where-we-support/prairies/</loc>
-		<lastmod>2024-05-30T19:01:41+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/our-work/where-we-support/yukon/</loc>
-		<lastmod>2024-06-17T18:54:17+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/updates/</loc>
-		<lastmod>2024-06-17T22:46:22+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/who-we-are/our-community/</loc>
-		<lastmod>2024-06-17T23:02:07+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/our-work/</loc>
-		<lastmod>2024-06-17T23:14:11+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/our-work/our-impact/</loc>
-		<lastmod>2024-06-17T23:15:56+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/resources/</loc>
-		<lastmod>2024-06-27T21:12:45+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/who-we-are/</loc>
-		<lastmod>2024-08-06T21:35:10+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/qui-sommes-nous/notre-mission/</loc>
-		<lastmod>2024-08-07T20:33:16+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/qui-sommes-nous/notre-communaute/</loc>
-		<lastmod>2024-08-07T20:38:34+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/qui-sommes-nous/</loc>
-		<lastmod>2024-08-08T20:19:58+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/our-work/our-approach/</loc>
-		<lastmod>2024-08-08T20:50:08+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/notre-travail/nos-regions/canada-atlantique/</loc>
-		<lastmod>2024-08-08T21:46:56+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/ressources/</loc>
-		<lastmod>2024-08-08T21:56:40+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/actualites/</loc>
-		<lastmod>2024-08-08T21:59:12+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/notre-travail/</loc>
-		<lastmod>2024-08-08T22:29:07+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/notre-travail/notre-approche-3/</loc>
-		<lastmod>2024-08-08T22:29:41+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/notre-travail/notre-impact/</loc>
-		<lastmod>2024-08-08T22:29:55+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/notre-travail/nos-regions/colombie-britannique/</loc>
-		<lastmod>2024-08-08T22:43:52+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/notre-travail/nos-regions/prairies/</loc>
-		<lastmod>2024-08-08T22:45:37+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/notre-travail/nos-regions/yukon/</loc>
-		<lastmod>2024-08-08T22:46:32+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/fr-home/</loc>
-		<lastmod>2024-08-08T22:55:00+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/notre-travail/les-reponses-a-vos-questions/</loc>
-		<lastmod>2024-08-13T03:18:49+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/our-work/questions-answered/</loc>
-		<lastmod>2024-08-13T03:19:10+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/qui-sommes-nous/nos-racines/</loc>
-		<lastmod>2024-08-13T03:42:56+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/who-we-are/our-roots/</loc>
-		<lastmod>2024-08-13T16:42:28+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/our-work/where-we-support/atlantic-canada/</loc>
-		<lastmod>2024-08-13T16:56:29+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/our-work/where-we-support/</loc>
-		<lastmod>2024-08-13T17:10:44+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/notre-travail/nos-regions/</loc>
-		<lastmod>2024-08-13T17:15:00+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/faites-un-don/</loc>
-		<lastmod>2025-12-12T20:47:02+00:00</lastmod>
-	</url>
-	<url>
-		<loc>/who-we-are/our-mission/</loc>
-		<lastmod>2026-02-04T16:31:15+00:00</lastmod>
-	</url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sogi123archive.org/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/fr-home/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/actualites/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/actualites/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/updates/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/updates/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/faites-un-don/</loc>
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/fr-home/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/fr-home/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/notre-travail/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/notre-travail/les-reponses-a-vos-questions/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/les-reponses-a-vos-questions/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/questions-answered/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/questions-answered/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/notre-travail/nos-regions/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/nos-regions/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/where-we-support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/where-we-support/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/notre-travail/nos-regions/canada-atlantique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/nos-regions/canada-atlantique/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/where-we-support/atlantic-canada/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/where-we-support/atlantic-canada/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/notre-travail/nos-regions/colombie-britannique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/nos-regions/colombie-britannique/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/where-we-support/british-columbia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/where-we-support/british-columbia/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/notre-travail/nos-regions/prairies/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/nos-regions/prairies/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/where-we-support/prairies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/where-we-support/prairies/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/notre-travail/nos-regions/yukon/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/nos-regions/yukon/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/where-we-support/yukon/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/where-we-support/yukon/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/notre-travail/notre-approche-3/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/notre-approche-3/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/our-approach/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/our-approach/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/notre-travail/notre-impact/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/notre-impact/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/our-impact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/our-impact/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/our-work/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/our-work/our-approach/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/notre-approche-3/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/our-approach/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/our-approach/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/our-work/our-impact/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/notre-impact/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/our-impact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/our-impact/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/our-work/questions-answered/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/les-reponses-a-vos-questions/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/questions-answered/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/questions-answered/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/our-work/where-we-support/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/nos-regions/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/where-we-support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/where-we-support/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/our-work/where-we-support/atlantic-canada/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/nos-regions/canada-atlantique/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/where-we-support/atlantic-canada/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/where-we-support/atlantic-canada/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/our-work/where-we-support/british-columbia/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/nos-regions/colombie-britannique/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/where-we-support/british-columbia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/where-we-support/british-columbia/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/our-work/where-we-support/prairies/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/nos-regions/prairies/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/where-we-support/prairies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/where-we-support/prairies/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/our-work/where-we-support/yukon/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/notre-travail/nos-regions/yukon/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/our-work/where-we-support/yukon/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/our-work/where-we-support/yukon/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/qui-sommes-nous/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/qui-sommes-nous/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/who-we-are/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/who-we-are/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/qui-sommes-nous/nos-racines/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/qui-sommes-nous/nos-racines/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/who-we-are/our-roots/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/who-we-are/our-roots/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/qui-sommes-nous/notre-communaute/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/qui-sommes-nous/notre-communaute/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/who-we-are/our-community/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/who-we-are/our-community/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/qui-sommes-nous/notre-mission/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/qui-sommes-nous/notre-mission/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/who-we-are/our-mission/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/who-we-are/our-mission/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/resources/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/ressources/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resources/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/ressources/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/ressources/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/resources/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/updates/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/actualites/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/updates/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/updates/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/who-we-are/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/qui-sommes-nous/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/who-we-are/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/who-we-are/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/who-we-are/our-community/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/qui-sommes-nous/notre-communaute/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/who-we-are/our-community/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/who-we-are/our-community/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/who-we-are/our-mission/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/qui-sommes-nous/notre-mission/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/who-we-are/our-mission/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/who-we-are/our-mission/" />
+  </url>
+  <url>
+    <loc>https://sogi123archive.org/who-we-are/our-roots/</loc>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sogi123archive.org/qui-sommes-nous/nos-racines/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sogi123archive.org/who-we-are/our-roots/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sogi123archive.org/who-we-are/our-roots/" />
+  </url>
 </urlset>
-<!-- XML Sitemap generated by Yoast SEO -->

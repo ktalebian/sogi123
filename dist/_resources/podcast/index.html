@@ -118,6 +118,31 @@
             fill: #000000
         }
 
+        @media (max-width: 560px) {
+            .custom-player .share-embed {
+                flex-wrap: wrap;
+                row-gap: 12px;
+            }
+            .custom-player .share-link {
+                flex: 1 1 0;
+                min-width: 0;
+            }
+            .custom-player .share-time-container {
+                display: flex;
+                align-items: center;
+                flex-basis: 100%;
+            }
+            .custom-player .share-social {
+                flex-wrap: wrap;
+                row-gap: 6px;
+            }
+        }
+
+        .custom-player .play-pause-button {
+            min-width: 44px;
+            min-height: 44px;
+        }
+
         .custom-player .player-modal-close svg path,
         .custom-player .play-pause-button svg path,
         .custom-player .cp-playlist-episode-button svg path {
@@ -436,7 +461,7 @@
                     <div class="player-modal-content">
                         <h3 class="player-modal-title">Share Episode</h3>
 <div class="share-embed">
-    <label for="copy-link" class="share-label">Share</label>
+    <label for="episode-link" class="share-label">Share</label>
     <input type="text" id="episode-link" class="share-link" readonly value="https://player.captivate.fm/episode/ab77ccd4-3f2f-4c68-8eca-91f66796ccc6">
     <button class="copy-link">Copy<span> link</span></button>
     <div class="share-time-container">
@@ -444,11 +469,11 @@
             <input class="styled-checkbox" type="checkbox" id="start_at" name="start_at">
             <label for="start_at">Start at</label>
         </span>
-        <input type="text" class="share-time" value="0">
+        <input type="text" class="share-time" aria-label="Start time" value="0">
     </div>
 </div>
 <div class="share-iframe">
-    <label for="copy-link" class="embed-label">Embed</label>
+    <label for="iframe-link" class="embed-label">Embed</label>
     <input type="text" id="iframe-link" class="share-link" readonly value='&lt;div style="width: 100%; height: 200px; margin-bottom: 20px; border-radius: 6px; overflow:hidden;"&gt;&lt;iframe style="width: 100%; height: 200px;" frameborder="no" scrolling="no" allow="clipboard-write" seamless src="https://player.captivate.fm/episode/ab77ccd4-3f2f-4c68-8eca-91f66796ccc6"&gt;&lt;/iframe&gt;&lt;/div&gt;'>
     <button class="copy-link">Copy<span> code</span></button>
 </div>

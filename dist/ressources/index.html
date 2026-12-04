@@ -180,20 +180,11 @@ var pbLocalizeObj = {"ajax":"/wp-admin/admin-ajax.php","seconds":"seconds","this
 			
 
 <form role="search" method="get" class="custom-searchform" action="/_archive/search/fr/">
-<label>
-		<span class="screen-reader-text">Search for:</span>
-		<input type="search" class="search-field" placeholder="Recherche..." value="" name="s">
-	</label> 
-    <hr class="search-vert-line">
-
-    <input type="search" class="search-field" placeholder="Recherche..." value="" name="s">
-   
-
-    <button type="submit" name="submit" class="no-btn custom-search__submit " id="searchsubmit2" value="Search">
-    <img src="/wp-content/themes/sogi/images/svg/graphite-search.svg" />
+    <hr class="search-vert-line" aria-hidden="true">
+    <input type="search" class="search-field" aria-label="Rechercher sur le site" placeholder="Recherche..." name="s" enterkeyhint="search">
+    <button type="submit" class="no-btn custom-search__submit" aria-label="Rechercher">
+        <img src="/wp-content/themes/sogi/images/svg/graphite-search.svg" alt="">
     </button>
-
-</input>
 </form>
 
 
@@ -240,7 +231,7 @@ var pbLocalizeObj = {"ajax":"/wp-admin/admin-ajax.php","seconds":"seconds","this
 <div id="resourceApp" data-filter="">
 	<div class="new-search">
 		<div class="app-search header-search-container search-visible resource-search">
-			<label class="screen-reader-text" for="post-search">Search posts</label>
+			<label class="screen-reader-text" for="post-search">Rechercher des ressources</label>
 			<input v-on:keyup.enter="searchProjects" id="post-search" name="search" type="text" v-model="searchTerm" placeholder="Recherche..." />
 			<button class="custom-search-btn" v-on:click="searchProjects">
 				<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -258,9 +249,9 @@ var pbLocalizeObj = {"ajax":"/wp-admin/admin-ajax.php","seconds":"seconds","this
 			<!-- Grade Level -->
 			
 			<div class="custom-select" :class="{ selected: selectedGrade !== 'all' }">
-				<label for="types"><span class="screen-reader-text">Tous les niveaux scolaires</span></label>
-				<select
-					v-model="selectedGrade"
+				<label for="filter-grade"><span class="screen-reader-text">Tous les niveaux scolaires</span></label>
+				<select id="filter-grade"
+                    v-model="selectedGrade"
 					v-on:change="filterProjects">
 					<option disabled value="all">Tous les niveaux scolaires</option>
 											<option value="172">6 - 8</option>
@@ -273,9 +264,9 @@ var pbLocalizeObj = {"ajax":"/wp-admin/admin-ajax.php","seconds":"seconds","this
 			<!-- Language -->
 			
 			<div class="custom-select" :class="{ selected: selectedLang !== 'all' }">
-				<label for="types"><span class="screen-reader-text">Toutes les langues</span></label>
-				<select
-					v-model="selectedLang"
+				<label for="filter-language"><span class="screen-reader-text">Toutes les langues</span></label>
+				<select id="filter-language"
+                    v-model="selectedLang"
 					v-on:change="filterProjects">
 					<option disabled value="all">Toutes les langues</option>
 											<option value="179">Anglais</option>
@@ -286,9 +277,9 @@ var pbLocalizeObj = {"ajax":"/wp-admin/admin-ajax.php","seconds":"seconds","this
 			<!-- Region -->
 			
 			<div class="custom-select" :class="{ selected: selectedRegion !== 'all' }">
-				<label for="types"><span class="screen-reader-text">Toutes les régions</span></label>
-				<select
-					v-model="selectedRegion"
+				<label for="filter-region"><span class="screen-reader-text">Toutes les régions</span></label>
+				<select id="filter-region"
+                    v-model="selectedRegion"
 					v-on:change="filterProjects">
 					<option disabled value="all">Toutes les régions</option>
 											<option value="175">Canada Atlantique</option>
@@ -303,9 +294,9 @@ var pbLocalizeObj = {"ajax":"/wp-admin/admin-ajax.php","seconds":"seconds","this
 			<!-- Type filter - uses selectedType not selected as in filter component -->
 			
 			<div class="custom-select" :class="{ selected: selectedType !== 'all' }">
-				<label for="types"><span class="screen-reader-text">Tous les types de ressources</span></label>
-				<select
-					v-model="selectedType"
+				<label for="filter-type"><span class="screen-reader-text">Tous les types de ressources</span></label>
+				<select id="filter-type"
+                    v-model="selectedType"
 					v-on:change="filterProjects">
 					<option disabled value="all">Tous les types de ressources</option>
 											<option value="181">Boîte à outils du personnel enseignant</option>
@@ -315,7 +306,7 @@ var pbLocalizeObj = {"ajax":"/wp-admin/admin-ajax.php","seconds":"seconds","this
 										<option value="all">Tous les types de ressources</option>
 				</select>
 			</div>
-			<div><button class="clear-filters btn--skinny" v-if="selected !== 'all'" v-on:click="clearFilters()">Effacer les filtres de recherche</button>
+			<div class="filter-reset" v-if="selected !== 'all'"><button class="clear-filters btn--skinny" v-on:click="clearFilters()">Effacer les filtres de recherche</button>
 			</div>
 		</div>
 	</div>

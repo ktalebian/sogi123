@@ -181,20 +181,11 @@ var pbLocalizeObj = {"ajax":"/wp-admin/admin-ajax.php","seconds":"seconds","this
 			
 
 <form role="search" method="get" class="custom-searchform" action="/_archive/search/en/">
-<label>
-		<span class="screen-reader-text">Search for:</span>
-		<input type="search" class="search-field" placeholder="Search..." value="" name="s">
-	</label> 
-    <hr class="search-vert-line">
-
-    <input type="search" class="search-field" placeholder="Search..." value="" name="s">
-   
-
-    <button type="submit" name="submit" class="no-btn custom-search__submit " id="searchsubmit2" value="Search">
-    <img src="/wp-content/themes/sogi/images/svg/graphite-search.svg" />
+    <hr class="search-vert-line" aria-hidden="true">
+    <input type="search" class="search-field" aria-label="Search the site" placeholder="Search..." name="s" enterkeyhint="search">
+    <button type="submit" class="no-btn custom-search__submit" aria-label="Search">
+        <img src="/wp-content/themes/sogi/images/svg/graphite-search.svg" alt="">
     </button>
-
-</input>
 </form>
 
 

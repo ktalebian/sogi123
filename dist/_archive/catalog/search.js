@@ -1,7 +1,7 @@
 (async () => {
   const lang = document.documentElement.lang.startsWith('fr') ? 'fr' : 'en';
   const params = new URLSearchParams(location.search);
-  const term = params.getAll('s').filter(value => value.trim()).at(-1)?.trim() || '';
+  const term = params.getAll('s').at(-1)?.trim() || '';
   const normalize = str => str.toLocaleLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
   const keyword = normalize(term);
   const words = keyword.split(/\s+/).filter(Boolean);

@@ -4969,6 +4969,104 @@ nav ul {
   width: 100%;
 }
 
+.main-navigation .submenu-toggle[hidden],
+.main-navigation .sub-menu[hidden] {
+  display: none !important;
+}
+
+@media screen and (max-width: 68.6875rem) {
+  #header {
+    min-height: 78px;
+    padding: 16px 20px;
+  }
+  #header .home-logo {
+    display: flex;
+    align-items: center;
+    flex: 0 1 auto;
+    margin-right: 0;
+    max-width: min(191px, calc(100vw - 158px));
+    min-height: 44px;
+  }
+  #header .home-logo svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+  #header .main-navigation {
+    width: auto;
+    padding: 0;
+  }
+  #header .header-buttons-small-screens {
+    top: 17px;
+    right: 78px;
+  }
+  #header .header-buttons-small-screens select {
+    min-width: 44px;
+    min-height: 44px;
+    font-size: 16px;
+  }
+  #header button.menu-toggle {
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: 6px;
+    padding: 4px;
+    top: 15px;
+    right: 18px;
+    width: 48px;
+    height: 48px;
+  }
+  #header .menu-toggle .bar {
+    margin: 0;
+  }
+  #header .nav-drawer {
+    height: 100vh;
+    height: 100dvh;
+    overscroll-behavior: contain;
+  }
+  #header .nav-drawer .header-buttons {
+    display: block;
+    max-width: 400px;
+  }
+  #header .nav-drawer .header-buttons > :not(.header-search-container) {
+    display: none;
+  }
+  #header .nav-drawer .custom-searchform {
+    position: static;
+    width: 100%;
+    display: flex;
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+  }
+  #header .menu-item-has-children > a::after {
+    display: none;
+  }
+  #header .menu-item-has-children > a {
+    display: inline-flex;
+    align-items: center;
+    width: calc(100% - 50px);
+    min-height: 44px;
+    margin-bottom: 0;
+  }
+  #header .submenu-toggle {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    margin: 0;
+    vertical-align: middle;
+    border: 0;
+    background: transparent url("/wp-content/themes/sogi/images/svg/nav-down-arrow.svg") center / 14px auto no-repeat;
+  }
+  #header .submenu-toggle[aria-expanded="true"] {
+    background-image: url("/wp-content/themes/sogi/images/svg/nav-up-arrow.svg");
+  }
+  #header :is(button, a, select):focus-visible {
+    outline: 2px solid white;
+    outline-offset: 2px;
+  }
+}
+
 .nav-drawer {
   display: none;
 }
@@ -5349,6 +5447,23 @@ body {
 .hero .content h1 {
   max-width: 740px;
   hyphens: manual;
+}
+@media screen and (max-width: 799px) {
+  .hero {
+    padding: clamp(100px, 17vw, 136px) clamp(20px, 5vw, 40px) 32px;
+  }
+  .hero .content h1 {
+    font-size: clamp(34px, 7.1vw, 54px);
+    overflow-wrap: break-word;
+  }
+  .hero .fade-me {
+    opacity: 1;
+    transform: none;
+  }
+}
+.ays-pb-modal .ays-pb-modal-close {
+  min-width: 44px;
+  min-height: 44px;
 }
 .hero .btn--skinny {
   margin-left: 0;
@@ -6615,4 +6730,91 @@ aside .shape {
 }
 .resources-sidebar li a:hover {
   border-bottom-color: #3674D9;
+}
+
+/* Keep searches usable alongside their submit button at every width. */
+.custom-searchform {
+  align-items: center;
+}
+.custom-searchform .search-field {
+  flex: 1 1 0%;
+  min-width: 0;
+}
+.header-search-container .custom-search__submit {
+  display: inline-flex !important;
+}
+.custom-searchform .custom-search__submit {
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  padding: 8px;
+}
+.custom-searchform .custom-search__submit img {
+  width: 100%;
+  height: 100%;
+}
+.search-circle .custom-searchform input {
+  min-width: 0;
+}
+.app-search.header-search-container.search-visible.resource-search {
+  width: min(35rem, 100%);
+  min-width: 0;
+}
+.app-search input {
+  box-sizing: border-box;
+  min-height: 44px;
+  padding-right: 48px;
+}
+.app-search .custom-search-btn {
+  bottom: 0;
+  width: 44px;
+  height: 44px;
+  padding: 7px;
+}
+
+/* The resource taxonomy labels and reset action wrap within the content column. */
+#resourceApp .ajax-filter-multi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+  width: 100%;
+  min-width: 0;
+  gap: 12px;
+  padding-bottom: 0;
+  overflow: visible;
+}
+#resourceApp .custom-select {
+  margin: 0;
+  min-width: 0;
+}
+#resourceApp .custom-select select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 1.2rem 4rem 1.2rem 1.5rem;
+  background-position: center right 12px;
+  background-size: 18px;
+  font-size: 1.6rem;
+}
+#resourceApp .filter-reset {
+  grid-column: 1 / -1;
+}
+#resourceApp .clear-filters {
+  position: static;
+  max-width: 100%;
+}
+html:lang(fr) #resourceApp .ajax-filter-multi {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr));
+}
+@media (max-width: 360px) {
+  .page-template-page-resource-template .resources-page.section-container {
+    padding-inline: 12px;
+  }
+}
+.custom-searchform :is(.search-field, .custom-search__submit):focus-visible,
+.app-search :is(input, .custom-search-btn):focus-visible,
+#resourceApp .custom-select select:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
 }

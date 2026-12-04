@@ -1,149 +1,125 @@
-/**
- * File navigation.js.
- *
- * Handles toggling the navigation menu for small screens and enables TAB key
- * navigation support for dropdown menus.
- */
-( function() {
-	const siteNavigation = document.getElementById( 'site-navigation' );
-	const docHTML = document.getElementsByTagName('html')[0];
+// Preserve direct links to each section and give its submenu a separate disclosure.
+(function () {
+  const nav = document.getElementById('site-navigation');
+  if (!nav) return;
 
-	// Return early if the navigation doesn't exist.
-	if ( ! siteNavigation ) {
-		return;
-	}
+  const toggle = nav.querySelector('.menu-toggle');
+  const drawer = nav.querySelector('.nav-drawer');
+  const menu = drawer && drawer.querySelector('ul');
+  if (!toggle || !menu) return;
+  const mobile = window.matchMedia('(max-width: 68.6875rem)');
+  const french = document.documentElement.lang.startsWith('fr');
+  const controls = [];
 
-	const button = siteNavigation.getElementsByTagName( 'button' )[ 0 ];
+  menu.classList.add('nav-menu');
+  // The original nav list and main landmark both used the id "main".
+  menu.id = 'primary-menu';
+  drawer.id = 'navigation-drawer';
+  toggle.setAttribute('aria-controls', drawer.id);
+  nav.setAttribute('aria-label', french ? 'Navigation principale' : 'Primary navigation');
 
-	// Return early if the button doesn't exist.
-	if ( 'undefined' === typeof button ) {
-		return;
-	}
+  function setSubmenu(control, open) {
+    control.button.setAttribute('aria-expanded', String(open));
+    control.item.classList.toggle('focus', open);
+    control.list.hidden = !open;
+    control.list.inert = !open;
+  }
 
-	const menu = siteNavigation.getElementsByTagName( 'ul' )[ 0 ];
+  function resetSubmenus() {
+    for (const control of controls) {
+      setSubmenu(control, false);
+      control.button.hidden = !mobile.matches;
+      if (!mobile.matches) {
+        control.list.hidden = false;
+        control.list.inert = false;
+      }
+    }
+  }
 
-	// Hide menu toggle button if menu is empty and return early.
-	if ( 'undefined' === typeof menu ) {
-		button.style.display = 'none';
-		return;
-	}
+  function setDrawer(open, restoreFocus = false) {
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', french
+      ? (open ? 'Fermer le menu' : 'Ouvrir le menu')
+      : (open ? 'Close menu' : 'Open menu'));
+    nav.classList.toggle('toggled', open);
+    document.body.classList.toggle('nav-toggled', open);
+    document.documentElement.classList.toggle('no-scroll', open);
+    drawer.inert = mobile.matches && !open;
+    if (open) menu.querySelector('a[href]').focus();
+    else resetSubmenus();
+    if (restoreFocus) toggle.focus();
+  }
 
-	if ( ! menu.classList.contains( 'nav-menu' ) ) {
-		menu.classList.add( 'nav-menu' );
-	}
+  for (const [index, link] of [...menu.querySelectorAll('li > a')].entries()) {
+    const item = link.parentElement;
+    const list = item.querySelector(':scope > ul');
+    if (!list) continue;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'submenu-toggle';
+    list.id = 'navigation-submenu-' + index;
+    button.setAttribute('aria-controls', list.id);
+    button.setAttribute('aria-label', (french ? 'Sous-menu ' : 'Submenu for ') + link.textContent.trim());
+    link.after(button);
+    const control = { item, list, button };
+    controls.push(control);
+    button.addEventListener('click', () => {
+      const opening = button.getAttribute('aria-expanded') !== 'true';
+      for (const other of controls) {
+        if (other !== control && !other.item.contains(item)) setSubmenu(other, false);
+      }
+      setSubmenu(control, opening);
+    });
+    // Keep desktop flyouts open while keyboard focus moves among descendants.
+    item.addEventListener('focusin', () => {
+      if (!mobile.matches) item.classList.add('focus');
+    });
+    item.addEventListener('focusout', event => {
+      if (!mobile.matches && !item.contains(event.relatedTarget)) item.classList.remove('focus');
+    });
+  }
 
-	// Toggle the .toggled class and the aria-expanded value each time the button is clicked.
-	button.addEventListener( 'click', function() {
-		siteNavigation.classList.toggle( 'toggled' );
-		docHTML.classList.toggle('no-scroll');
-		document.body.classList.toggle('nav-toggled');
+  setDrawer(false);
+  toggle.addEventListener('click', () => {
+    const opening = !nav.classList.contains('toggled');
+    setDrawer(opening, !opening);
+  });
+  mobile.addEventListener('change', () => setDrawer(false));
+  document.addEventListener('click', event => {
+    if (nav.classList.contains('toggled') && !nav.contains(event.target)) setDrawer(false);
+  });
+  nav.addEventListener('keydown', event => {
+    if (!nav.classList.contains('toggled') || event.defaultPrevented) return;
+    if (event.key === 'Escape') {
+      // An open search field gets its own Escape handler.
+      if (event.target.closest('.custom-searchform.search-visible')) return;
+      event.preventDefault();
+      setDrawer(false, true);
+    } else if (event.key === 'Tab') {
+      const visible = [...nav.querySelectorAll('a[href], button, select, input:not([type="hidden"])')]
+        .filter(node => !node.disabled && !node.closest('[inert], [hidden]') && node.getClientRects().length);
+      const first = visible[0], last = visible[visible.length - 1];
+      if (event.shiftKey && event.target === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && event.target === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+  });
 
-		if ( button.getAttribute( 'aria-expanded' ) === 'true' ) {
-			button.setAttribute( 'aria-expanded', 'false' );
-		} else {
-			button.setAttribute( 'aria-expanded', 'true' );
-		}
-	} );
-
-	// Remove the .toggled class and set aria-expanded to false when the user clicks outside the navigation.
-	document.addEventListener( 'click', function( event ) {
-		const isClickInside = siteNavigation.contains( event.target );
-
-		if ( ! isClickInside ) {
-			siteNavigation.classList.remove( 'toggled' );
-			docHTML.classList.remove('no-scroll');
-			document.body.classList.remove('nav-toggled');
-			button.setAttribute( 'aria-expanded', 'false' );
-		}
-	} );
-
-	// Get all the link elements within the menu.
-	const links = menu.getElementsByTagName( 'a' );
-
-	// Get all the link elements with children within the menu.
-	const linksWithChildren = menu.querySelectorAll( '.menu-item-has-children > a, .page_item_has_children > a' );
-
-	// Toggle focus each time a menu link is focused or blurred.
-	for ( const link of links ) {
-		link.addEventListener( 'focus', toggleFocus, true );
-		link.addEventListener( 'blur', toggleFocus, true );
-	}
-
-	// Toggle focus each time a menu link with children receive a touch event.
-	for ( const link of linksWithChildren ) {
-		link.addEventListener( 'click', toggleFocus, false );
-	}
-
-	/**
-	 * Sets or removes .focus class on an element.
-	 */
-	function toggleFocus() {
-		if ( event.type === 'focus' || event.type === 'blur' ) {
-			let self = this;
-			// Move up through the ancestors of the current link until we hit .nav-menu.
-			while ( ! self.classList.contains( 'nav-menu' ) ) {
-				// On li elements toggle the class .focus.
-				if ( 'li' === self.tagName.toLowerCase() ) {
-					if(!document.body.classList.contains('nav-toggled')) {
-						self.classList.toggle( 'focus' );
-					}
-				}
-				self = self.parentNode;
-			}
-		}
-
-		if ( event.type === 'click' ) {
-			const menuItem = this.parentNode;
-			if(document.body.classList.contains('nav-toggled')) {
-				event.preventDefault();
-				for ( const link of menuItem.parentNode.children ) {
-					if ( menuItem !== link ) {
-						link.classList.remove( 'focus' );
-					}
-				}
-				menuItem.classList.toggle( 'focus' );
-		}
-		}
-	}
-}() );
-
-
-
-
-/**
- * navigation.js
- *
- * Handles toggling the navigation menu for small screens.
- */
-
-// ( function() {
-// 	var container, button, menu;
-
-// 	container = document.getElementById( 'site-navigation' );
-// 	if ( ! container )
-// 		return;
-
-// 	button = container.getElementsByTagName( 'h1' )[0];
-// 	if ( 'undefined' === typeof button )
-// 		return;
-
-// 	menu = container.getElementsByTagName( 'ul' )[0];
-
-// 	// Hide menu toggle button if menu is empty and return early.
-// 	if ( 'undefined' === typeof menu ) {
-// 		button.style.display = 'none';
-// 		return;
-// 	}
-
-// 	if ( -1 === menu.className.indexOf( 'nav-menu' ) )
-// 		menu.className += ' nav-menu';
-
-// 	button.onclick = function() {
-// 		if ( -1 !== container.className.indexOf( 'toggled' ) )
-// 			container.className = container.className.replace( ' toggled', '' );
-// 		else
-// 			container.className += ' toggled';
-// 	};
-// } )();
-
-
+  // Both inline Polylang listeners bind to the first of two identically named selects.
+  for (const [index, select] of [...nav.querySelectorAll('.pll-switcher-select')].entries()) {
+    select.id = 'site-language-' + (index + 1);
+    select.setAttribute('aria-label', french ? 'Langue du site' : 'Website language');
+    select.addEventListener('change', event => {
+      event.stopImmediatePropagation();
+      window.location.assign(select.value);
+    }, true);
+  }
+  if (french) {
+    const smallDonate = nav.querySelector('.header-buttons-small-screens a[href="/donate/"]');
+    if (smallDonate) smallDonate.href = '/faites-un-don/';
+  }
+})();

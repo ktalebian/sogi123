@@ -229,12 +229,12 @@ export default {
     "description": "Comprenez le rôle de la sensibilisation, du respect et du renforcement des capacités dans le travail de SOGI 123 de la maternelle à la 12e année."
   },
   "/resources/": {
-    "name": "Teaching resources for SOGI-inclusive schools",
-    "description": "Find lesson plans, educator toolkits, learning modules and resources for families. Filter the collection by grade level, language, region or resource type."
+    "name": "Gender identity and LGBTQ+ classroom resources",
+    "description": "Find lesson plans and teaching tools about sexual orientation and gender identity, from media stereotypes to LGBTQ+ rights in Canada. Browse by grade or language."
   },
   "/ressources/": {
-    "name": "Ressources pédagogiques sur l’OSIG",
-    "description": "Trouvez des leçons, des trousses, des modules et des ressources pour les familles. Filtrez par niveau scolaire, langue, région ou type de ressource."
+    "name": "Leçons et ressources sur l’OSIG en classe",
+    "description": "Explorez des leçons sur l’orientation sexuelle et l’identité de genre, des stéréotypes dans les médias aux droits LGBTQ+ au Canada. Filtrez par niveau scolaire."
   },
   "/resurgence-bispirituelle-autochtoniser-les-cadres-dinclusion-de-losig/": {
     "name": "Résurgence bispirituelle et dialogues autochtones",

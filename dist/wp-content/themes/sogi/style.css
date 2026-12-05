@@ -6826,6 +6826,28 @@ html:lang(fr) #resourceApp .ajax-filter-multi {
 }
 
 /* Native indexes keep every catalogue entry accessible with or without filters. */
+#resourceApp[v-cloak] { display: block; }
+#resourceApp[v-cloak] > :not(.resource-topics) { display: none; }
+.resource-topics {
+  padding-block: 2rem;
+  text-align: start;
+}
+.resource-topics h2 { margin: 0 0 1rem; }
+.resource-topics ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: .5rem 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.resource-topics a {
+  display: inline-block;
+  padding-block: .6rem;
+  color: #402682;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
 .catalogue-index {
   margin-block: 2.5rem 0;
   border-block-start: 1px solid #bdb8aa;

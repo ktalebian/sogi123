@@ -29,6 +29,40 @@ APPS = {
     "posts": ("updatesApp", "updatesApp"),
 }
 
+RESOURCE_TOPICS = {
+    "en": ("Explore teaching resources by topic", [
+        ("/question/what-does-sogi-mean/", "What SOGI means in schools"),
+        ("/resource/4-5-physical-and-health-education-gender-identity-media-and-stereotypes/",
+         "Gender identity and media stereotypes (grades 4–5)"),
+        ("/resource/5-6-7-social-studies-lgbtq-human-rights/", "LGBTQ+ rights in Canada (grades 5–7)"),
+    ]),
+    "fr": ("Explorer les ressources par thème", [
+        ("/question/que-signifie-osig/", "Que signifie l’OSIG à l’école?"),
+        ("/resource/education-physique-et-sante-4e-et-5e-annee-identite-de-genre-medias-et-stereotypes/",
+         "Identité de genre et stéréotypes dans les médias (4e et 5e année)"),
+        ("/resource/sciences-humaines-5e-a-la-7e-annee-droits-des-personnes-lgbtq/",
+         "Droits des personnes LGBTQ+ au Canada (5e à 7e année)"),
+    ]),
+}
+
+
+def update_resource_topics(markup, language):
+    heading, topics = RESOURCE_TOPICS[language]
+    nav = ['<nav class="resource-topics" aria-labelledby="resource-topics-title">',
+           f'  <h2 class="h4" id="resource-topics-title">{escape(heading)}</h2>', '  <ul>']
+    for path, label in topics:
+        if not (DIST / path.strip("/") / "index.html").is_file():
+            raise ValueError(f"Missing topic link: {path}")
+        nav.append(f'    <li><a href="{escape(path, quote=True)}">{escape(label)}</a></li>')
+    nav.extend(['  </ul>', '</nav>'])
+    # Place the links between the filters and the first resource card.
+    marker = '<ul v-show="loadResults" class="card-container">'
+    pattern = r'(?:<nav class="resource-topics"[^>]*>.*?</nav>\s*)?' + re.escape(marker)
+    markup, count = re.subn(pattern, "\n".join(nav) + "\n\t" + marker, markup, flags=re.S)
+    if count != 1:
+        raise ValueError(f"Expected one resource results list for {language}")
+    return markup
+
 
 def title(row):
     value = row["title"]
@@ -88,6 +122,8 @@ def update(kind, language, path, check):
         markup = markup.replace(f'<div id="{app_id}" data-filter=', f'<div id="{app_id}" v-cloak data-filter=')
     if count != 1:
         raise ValueError(f"Expected one insertion point on {page}")
+    if kind == "resource":
+        markup = update_resource_topics(markup, language)
     if kind == "search":
         markup = markup.replace('<section class="new-search">', '<section class="new-search" v-cloak>')
         original_heading = "Search Results for: " if language == "en" else "Vos résultats de recherche pour: "

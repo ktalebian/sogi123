@@ -144,8 +144,4 @@
       window.location.assign(select.value);
     }, true);
   }
-  if (french) {
-    const smallDonate = nav.querySelector('.header-buttons-small-screens a[href="/donate/"]');
-    if (smallDonate) smallDonate.href = '/faites-un-don/';
-  }
 })();

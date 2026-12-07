@@ -96,10 +96,6 @@ export default {
     "name": "Le premier sommet pédagogique SOGI des Prairies",
     "description": "En février 2024, le personnel enseignant de l’Alberta et de la Saskatchewan s’est réuni pour une demi-journée de discussions sur l’éducation inclusive."
   },
-  "/donate/": {
-    "name": "Donations and the SOGI 123 archive",
-    "description": "Learn how donations supported SOGI 123 and read the foundation’s closure announcement. This archive does not collect donations."
-  },
   "/evaluation-par-lubc-du-programme-sogi-123-dans-les-ecoles-de-la-colombie-britannique/": {
     "name": "L’évaluation de SOGI 123 par l’UBC",
     "description": "Consultez les résultats de l’étude de 2024 de l’UBC sur l’intimidation et la discrimination fondée sur l’orientation sexuelle dans les écoles de la province."
@@ -107,10 +103,6 @@ export default {
   "/faire-prevaloir-la-fierte-reflexions-apres-le-sommet-pedagogique-2023-de-sogi-en-colombie-britannique/": {
     "name": "Faire prévaloir la fierté au sommet SOGI de 2023",
     "description": "Le sommet virtuel de 2023 a réuni 430 membres du personnel enseignant des écoles publiques, indépendantes et des Premières Nations de la Colombie-Britannique."
-  },
-  "/faites-un-don/": {
-    "name": "Comment les dons soutenaient le projet",
-    "description": "Découvrez comment les dons soutenaient l’éducation inclusive de SOGI 123 et consultez l’annonce de la fondation ARC. Les archives ne recueillent pas de dons."
   },
   "/fr-home/": {
     "title": "Archives SOGI 123 | Ressources pédagogiques sur l’OSIG",

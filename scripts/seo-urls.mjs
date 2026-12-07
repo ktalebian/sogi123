@@ -33,6 +33,8 @@ export function getSeoInventory() {
     if (!group) continue;
 
     const path = sourcePath(canonical);
+    // The preservation snapshots retain the fundraising pages removed from the public archive.
+    if (path === "/donate/" || path === "/faites-un-don/") continue;
     const digest = createHash("sha256").update(originalOrigin + path).digest("hex");
     if (name !== digest + ".html") continue;
     if (!existsSync(join(dist, decodeURIComponent(path), "index.html"))) {

@@ -4528,72 +4528,10 @@ footer .main-footer {
   background-color: #FFFCE3;
   position: relative;
 }
-footer .main-footer .support-our-work {
-  position: relative;
-  padding: 40px;
-  display: flex;
-  flex-direction: column;
-  align-items: start;
-  z-index: 10;
-  background-color: #A428A3;
-  margin-bottom: 5rem;
-  margin-left: auto;
-  top: 0;
-  right: 0;
-  width: 100%;
-}
-footer .main-footer .support-our-work h4,
-footer .main-footer .support-our-work p {
-  color: #fff;
-}
-@media screen and (min-width: 800px) {
-  footer .main-footer .support-our-work {
-    margin-bottom: 0;
-    position: absolute;
-    width: 65%;
-    right: 9%;
-    transform: translateY(-89.25%);
-  }
-}
-@media screen and (min-width: 1000px) {
-  footer .main-footer .support-our-work {
-    width: 50%;
-  }
-}
-footer .main-footer .support-our-work .button {
-  margin: 0;
-  background-color: #FF9900;
-  border: 2px solid #FF9900;
-  transition: all 0.15s ease-in-out;
-  text-transform: uppercase;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: 0.05rem;
-  display: table;
-}
-footer .main-footer .support-our-work .button:hover {
-  transition: all 0.15s ease-in-out;
-  background-color: #333333;
-  border-bottom-color: white;
-  border: 2px solid #fff;
-}
-footer .main-footer .support-our-work .button:hover a {
-  color: #fff;
-}
 footer .main-footer .footer-nav--section {
   width: 100%;
   padding-bottom: 6rem;
   padding-top: 5rem;
-}
-@media screen and (min-width: 800px) {
-  footer .main-footer .footer-nav--section {
-    padding-top: 22rem;
-  }
-}
-@media screen and (min-width: 1200px) {
-  footer .main-footer .footer-nav--section {
-    padding-top: 20rem;
-  }
 }
 footer .main-footer .footer-nav--section .inner {
   width: 90%;
@@ -4896,9 +4834,8 @@ header .home-logo:hover svg path:nth-child(7) {
   justify-content: flex-end;
 }
 
-.header-buttons .button {
-  margin-left: 35px;
-  margin-right: 10px;
+.header-buttons .header-search {
+  margin-inline-start: 1rem;
 }
 
 .header-buttons .header-search:hover {
@@ -4920,27 +4857,11 @@ header .home-logo:hover svg path:nth-child(7) {
     right: 80px;
     top: 6px;
   }
-  .header-buttons-small-screens .btn--fat {
-    margin-left: 10px;
-    padding: 10px 20px;
-  }
-}
-@media (max-width: 640px) {
-  .header-buttons-small-screens {
-    right: 80px;
-  }
-  .header-buttons-small-screens .btn--fat {
-    margin-left: 10px;
-    padding: 10px 20px;
-  }
 }
 @media (max-width: 540px) {
   .header-buttons-small-screens {
     right: 80px;
     top: 38px;
-  }
-  .header-buttons-small-screens .btn--fat {
-    display: none;
   }
 }
 /*Navigation*/
@@ -5122,8 +5043,7 @@ nav ul {
   background-size: 100% 2px;
 }
 
-.main-navigation li.menu-item-has-children a:hover,
-.main-navigation a.btn--fat:hover {
+.main-navigation li.menu-item-has-children a:hover {
   background-size: 0% 2px;
 }
 

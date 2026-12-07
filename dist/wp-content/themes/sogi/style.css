@@ -4607,7 +4607,7 @@ footer .main-footer .footer-nav--section .socials .social:hover svg path {
 }
 @media screen and (min-width: 800px) {
   .footer-nav .footer {
-    flex-wrap: nowrap;
+    row-gap: 2rem;
   }
 }
 .footer-nav .footer > li {

@@ -1,5 +1,5 @@
 // Read the dismissal before the browser lays out the page.
-const noticeKey = 'sogi-archive-notice-20261204';
+const noticeKey = 'sogi-archive-notice-20261204-v2';
 try {
   if (sessionStorage.getItem(noticeKey)) document.documentElement.classList.add('notice-dismissed');
 } catch {

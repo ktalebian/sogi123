@@ -75,16 +75,20 @@ function metadata(context, entry) {
 }
 
 function archiveNotice(french) {
-  const name = french ? 'Archives SOGI 123' : 'SOGI 123 Archive';
-  const date = french ? '4 décembre 2026' : 'December 4, 2026';
+  const name = french ? 'Archive indépendante' : 'Independent archive';
+  const date = french ? '4 déc. 2026' : 'Dec 4, 2026';
+  const purpose = french
+    ? 'Copie à des fins de conservation uniquement. Ce site n’est affilié ni à SOGI 123 ni à la Fondation ARC.'
+    : 'This copy is for preservation only. This site is not affiliated with SOGI 123 or ARC Foundation.';
   const announcement = french
-    ? 'Fin des activités de la Fondation ARC (en anglais)'
-    : 'ARC Foundation’s closure announcement';
+    ? 'Annonce de fermeture (en anglais)'
+    : 'ARC Foundation closure notice';
   const dismiss = french ? 'Fermer l’annonce' : 'Dismiss archive notice';
   return `<div class="archive-notice" role="region" aria-label="${name}" data-nosnippet>
     <div>
       <strong>${name}</strong> · <time datetime="2026-12-04">${date}</time>
       <a href="/an-update-on-sogi-123/">${announcement}</a>
+      <span class="archive-notice__purpose">${purpose}</span>
     </div>
     <button type="button" aria-label="${dismiss}" hidden>×</button>
   </div>`;

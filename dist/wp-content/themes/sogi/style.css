@@ -4751,6 +4751,10 @@ footer .main-footer .footer-nav--section .socials .social:hover svg path {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.archive-notice__purpose {
+  display: block;
+  text-wrap: pretty;
+}
 .archive-notice button {
   position: absolute;
   top: 50%;
@@ -4774,9 +4778,20 @@ footer .main-footer .footer-nav--section .socials .social:hover svg path {
 }
 @media (max-width: 860px) {
   .archive-notice {
-    padding: 9px 52px 9px 18px;
+    padding: 9px 16px;
     font-size: 13px;
     text-align: left;
+  }
+  .archive-notice > div {
+    padding-right: 38px;
+  }
+  .archive-notice__purpose {
+    margin-right: -38px;
+    margin-top: 4px;
+  }
+  .archive-notice button {
+    top: 2px;
+    transform: none;
   }
   .archive-notice a {
     display: block;

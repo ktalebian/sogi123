@@ -4726,7 +4726,63 @@ footer .main-footer .footer-nav--section .socials .social:hover svg path {
 }
 
 .site {
+  position: relative;
   height: 100%;
+}
+
+.archive-notice {
+  position: relative;
+  padding: 12px 54px;
+  background: #fffce3;
+  color: #242735;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
+.notice-dismissed .archive-notice,
+.nav-toggled .archive-notice,
+.archive-notice [hidden] {
+  display: none;
+}
+.archive-notice a {
+  display: inline-block;
+  margin-inline-start: 12px;
+  color: #304e98;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.archive-notice button {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 0;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: 26px/1 sans-serif;
+}
+.archive-notice button:hover {
+  background: #f1edcf;
+}
+.archive-notice :focus-visible {
+  outline: 2px solid #304e98;
+  outline-offset: 1px;
+}
+@media (max-width: 860px) {
+  .archive-notice {
+    padding: 9px 52px 9px 18px;
+    font-size: 13px;
+    text-align: left;
+  }
+  .archive-notice a {
+    display: block;
+    width: fit-content;
+    margin-inline-start: 0;
+  }
 }
 
 .skiplink {
@@ -5380,10 +5436,6 @@ body {
     opacity: 1;
     transform: none;
   }
-}
-.ays-pb-modal .ays-pb-modal-close {
-  min-width: 44px;
-  min-height: 44px;
 }
 .hero .btn--skinny {
   margin-left: 0;

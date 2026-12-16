@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { join, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { load } from "cheerio";
 
@@ -74,6 +74,20 @@ export function getSeoInventory() {
 const xml = '<?xml version="1.0" encoding="UTF-8"?>';
 const sitemapNs = "http://www.sitemaps.org/schemas/sitemap/0.9";
 
+function getPdfInventory() {
+  const byDigest = new Map();
+  // WordPress paths contain YYYY/MM. Processing them in ascending order
+  // keeps the newest upload of identical bytes, independent of file mtimes.
+  const files = readdirSync(dist, { recursive: true }).filter(file => /\.pdf$/i.test(file)).sort();
+  for (const file of files) {
+    const digest = createHash("sha256").update(readFileSync(join(dist, file))).digest("hex");
+    // Several mirrored lesson plans use literal plus signs in their links.
+    const path = "/" + file.split(sep).map(part => encodeURIComponent(part).replaceAll("%2B", "+")).join("/");
+    byDigest.set(digest, path);
+  }
+  return [...byDigest.values()].sort().map(path => ({ path, alternates: {} }));
+}
+
 function formatUrlSet(pages) {
   const lines = [xml, `<urlset xmlns="${sitemapNs}" xmlns:xhtml="http://www.w3.org/1999/xhtml">`];
   for (const { path, alternates } of pages) {
@@ -98,9 +112,11 @@ function formatIndex(types) {
 
 export function writeCrawlFiles(inventory, { check = false } = {}) {
   const pages = [...inventory.values()];
+  const pdfs = getPdfInventory();
   const files = new Map([
-    ["sitemap.xml", formatUrlSet(pages)],
-    ["sitemap_index.xml", formatIndex(groups)],
+    ["sitemap.xml", formatUrlSet([...pages, ...pdfs])],
+    ["sitemap_index.xml", formatIndex([...groups, "pdf"])],
+    ["pdf-sitemap.xml", formatUrlSet(pdfs)],
     ["robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${ARCHIVE_ORIGIN}/sitemap.xml\n`],
   ]);
   for (const group of groups) {
@@ -126,10 +142,11 @@ export function writeCrawlFiles(inventory, { check = false } = {}) {
     if (check) throw new Error(`Stale or missing crawl file: dist/${name}`);
     writeFileSync(file, content);
   }
+  return pdfs.length;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const pages = getSeoInventory();
-  writeCrawlFiles(pages, { check: process.argv.includes("--check") });
-  console.log(`Verified sitemap inventory for ${pages.size} pages.`);
+  const pdfCount = writeCrawlFiles(pages, { check: process.argv.includes("--check") });
+  console.log(`Verified sitemap inventory for ${pages.size} pages and ${pdfCount} distinct PDFs.`);
 }

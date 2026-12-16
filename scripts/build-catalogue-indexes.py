@@ -45,6 +45,74 @@ RESOURCE_TOPICS = {
     ]),
 }
 
+# Archived downloads without a direct link from an indexable page. Keep titles
+# in the document's language, even when browsing the other catalogue.
+SUPPLEMENTARY_PDFS = {
+    "en": [
+        ("/wp-content/uploads/2025/11/EN-What-is-SOGI-123.pdf", "What is SOGI 123?"),
+        ("/_resources/apsc-saravyc.sites.olt.ubc.ca/SOGI-123-Eval-Executive-Summary.pdf",
+         "Evaluation of SOGI 123 in BC – executive summary"),
+        ("/wp-content/uploads/2024/08/Parent-Resources_Facilitators_Guide.pdf",
+         "Introduction to SOGI-inclusive education for parents – facilitator’s guide"),
+        ("/wp-content/uploads/2024/08/SOGI-Indigeneity-Facilitators-Guide.pdf",
+         "SOGI + Indigeneity – facilitator’s guide"),
+        ("/wp-content/uploads/2024/06/Two-Spirit-Resurgence-Finding-Belonging-in-SOGI-Inclusive-Frameworks.pdf",
+         "Two-Spirit Resurgence – Finding Belonging in SOGI Inclusive Frameworks"),
+        ("/_resources/static1.squarespace.com/K-12-SOGI-Books-List.pdf",
+         "SOGI-inclusive books for K–12 schools"),
+        ("/wp-content/uploads/2024/06/FINAL-47000Beads.pdf",
+         "47,000 Beads – diversity in sports lesson plan (K–5)"),
+        ("/wp-content/uploads/2024/08/Lesson-Plan-Surviving-the-City.pdf",
+         "Surviving the City – graphic novel unit plan (grades 6–12)"),
+        ("/wp-content/uploads/2024/05/Pink-Shirt-Day-Guide-Updated-2022.pdf", "Pink Shirt Day Toolkit (2022)"),
+        ("/_resources/teachers.ab.ca/PD-188b-1_SafeSpacesPoster8-5x11-2021-03.pdf", "Safe Space poster"),
+        ("/wp-content/uploads/2025/08/Albertas-Education-Amendment-Act-2024-Whats-Changed-Roadmap-2.pdf",
+         "Alberta’s Education Amendment Act, 2024 – What’s Changed"),
+        ("/wp-content/uploads/2025/09/Albertas-Education-Amendment-Act-2024-What-Stays-the-Same-Green-Flags2.pdf",
+         "Alberta’s Education Amendment Act, 2024 – What Stays the Same"),
+    ],
+    "fr": [
+        ("/wp-content/uploads/2025/11/FR-Quest-ce-que-SOGI-123.pdf", "Qu’est-ce que SOGI 123?"),
+        ("/wp-content/uploads/2024/08/SOGI123_ResourceGuide_FR.pdf",
+         "L’éducation OSIG-inclusive – guide de ressources"),
+        ("/wp-content/uploads/2024/06/FR_Parents-Facilitation-Ressources.pdf",
+         "Introduction à l’éducation inclusive en matière d’OSIG pour les parents – guide d’animation"),
+        ("/wp-content/uploads/2024/11/FR-Amour-intergenerationnel-Plan-de-lecon.pdf",
+         "Amour intergénérationnel – plan de leçon (8e à 12e année)"),
+    ],
+}
+PARENT_BROCHURES = [
+    ("en", "English", "anglais", "SOGI123_ParentBrochure_English.pdf"),
+    ("fr", "French", "français", "SOGI123_Parent_Brochure_French.pdf"),
+    ("ar", "Arabic", "arabe", "SOGI123_ParentBrochure_Arabic.pdf"),
+    ("fa", "Farsi", "persan", "SOGI123_ParentBrochure_Farsi.pdf"),
+    ("pa", "Punjabi", "pendjabi", "SOGI123_Parent_Brochure_Punjabi.pdf"),
+]
+
+
+def supplementary_index(languages):
+    french = languages[0] == "fr"
+    summary = "Ressources complémentaires (PDF)" if french else "Additional resources (PDF)"
+    block = ['<details id="supplementary-pdfs" class="catalogue-index">',
+             f'  <summary>{summary}</summary>']
+
+    def pdf_link(path, label, language):
+        if not (DIST / path.lstrip("/")).is_file():
+            raise ValueError(f"Missing supplementary PDF: {path}")
+        return f'    <li><a href="{escape(path, quote=True)}" hreflang="{language}">{escape(label)}</a></li>'
+
+    for group in languages:
+        heading = "Français" if group == "fr" else "English"
+        block.extend([f'  <h2 class="h4" lang="{group}">{heading}</h2>', f'  <ul lang="{group}">'])
+        block.extend(pdf_link(path, label, group) for path, label in SUPPLEMENTARY_PDFS[group])
+        block.append("  </ul>")
+    heading = "Brochures SOGI 123 pour les parents" if french else "SOGI 123 parent brochures"
+    block.extend([f'  <h2 class="h4">{heading}</h2>', "  <ul>"])
+    for language, en, fr, filename in PARENT_BROCHURES:
+        label = f"Brochure en {fr}" if french else f"Parent brochure in {en}"
+        block.append(pdf_link(f"/wp-content/uploads/2024/08/{filename}", label, language))
+    return [*block, "  </ul>", "</details>"]
+
 
 def update_resource_topics(markup, language):
     heading, topics = RESOURCE_TOPICS[language]
@@ -98,7 +166,10 @@ def index_markup(kind, language):
                 raise ValueError(f"Missing local catalogue destination: {path}")
             block.append(f'    <li><a href="{escape(path, quote=True)}">{escape(title(row))}</a></li>')
         block.append("  </ul>")
-    return "\n".join([*block, "</details>", END])
+    block.append("</details>")
+    if kind == "resource":
+        block.extend(supplementary_index(languages))
+    return "\n".join([*block, END])
 
 
 def update(kind, language, path, check):

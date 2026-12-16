@@ -74,7 +74,23 @@ function metadata(context, entry) {
   return lines.join('\n');
 }
 
-// Patch the parsed head elements at their source locations. Serializing entire
+function archiveNotice(french) {
+  const name = french ? 'Archives SOGI 123' : 'SOGI 123 Archive';
+  const date = french ? '4 décembre 2026' : 'December 4, 2026';
+  const announcement = french
+    ? 'Fin des activités de la Fondation ARC (en anglais)'
+    : 'ARC Foundation’s closure announcement';
+  const dismiss = french ? 'Fermer l’annonce' : 'Dismiss archive notice';
+  return `<div class="archive-notice" role="region" aria-label="${name}" data-nosnippet>
+    <div>
+      <strong>${name}</strong> · <time datetime="2026-12-04">${date}</time>
+      <a href="/an-update-on-sogi-123/">${announcement}</a>
+    </div>
+    <button type="button" aria-label="${dismiss}" hidden>×</button>
+  </div>`;
+}
+
+// Patch the parsed elements at their source locations. Serializing entire
 // captures would also rewrite the preserved WordPress markup, scripts and CSS.
 function updateDocument(source, $, generated) {
   const title = $('head > title').first()[0];
@@ -94,11 +110,12 @@ function updateDocument(source, $, generated) {
     }
     return { start, end, replacement };
   });
-  // The closure notice is repeated across the archive. Leave its visible text
-  // intact and let search snippets draw from the content of each page.
-  for (const popup of $('div.ays-pb-modals.av_pop_modals_2:not([data-nosnippet])').toArray()) {
-    const end = popup.sourceCodeLocation.startTag.endOffset - 1;
-    edits.push({ start: end, end, replacement: ' data-nosnippet' });
+  const site = $('body > .site').first()[0];
+  if (site) {
+    const existing = $('body > .archive-notice').first()[0]?.sourceCodeLocation;
+    const start = existing?.startOffset ?? site.sourceCodeLocation.startOffset;
+    const notice = archiveNotice($('html').attr('lang').startsWith('fr'));
+    edits.push({ start, end: existing?.endOffset ?? start, replacement: existing ? notice : notice + '\n\t' });
   }
   let result = source;
   for (const { start, end, replacement } of edits.reverse()) {
@@ -132,5 +149,5 @@ for (const file of globSync('**/*.html', { cwd: dist }).sort()) {
   changed++;
 }
 if (indexed.size !== pages.size) throw new Error('Missing content for a sitemap entry');
-writeCrawlFiles(pages, { check });
-console.log(`Checked ${indexed.size} indexable pages and the archive sitemap. Updated ${changed} HTML files.`);
+const pdfCount = writeCrawlFiles(pages, { check });
+console.log(`Checked ${indexed.size} indexable pages and ${pdfCount} distinct PDFs. Updated ${changed} HTML files.`);

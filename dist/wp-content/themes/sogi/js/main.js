@@ -1,6 +1,28 @@
+// Read the dismissal before the browser lays out the page.
+const noticeKey = 'sogi-archive-notice-20261204';
+try {
+  if (sessionStorage.getItem(noticeKey)) document.documentElement.classList.add('notice-dismissed');
+} catch {
+  // The notice also works when storage is disabled.
+}
+
 document.addEventListener('DOMContentLoaded', function () {
-  setTimeout(() => $('.home-video').addClass('fading'), 3300);
-  setTimeout(() => $('.home-video').addClass('hidden'), 4000);
+  const notice = document.querySelector('.archive-notice');
+  if (!notice) return;
+  const dismiss = notice.querySelector('button');
+  dismiss.hidden = false;
+  dismiss.addEventListener('click', () => {
+    notice.hidden = true;
+    document.querySelector('#header .home-logo')?.focus({preventScroll: true});
+    try {
+      sessionStorage.setItem(noticeKey, '1');
+    } catch {
+      // Dismiss for this page only.
+    }
+  });
+});
+
+document.addEventListener('DOMContentLoaded', function () {
   $('.fade-me').waypoint(function () {
     $(this.element).addClass('faded-in');
   }, {offset: '80%'});
@@ -35,69 +57,4 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     });
   }
-
-  const dialog = document.querySelector('.ays-pb-modal_2');
-  if (!dialog) return;
-  const overlay = dialog.closest('.ays-pb-modals');
-  const close = dialog.querySelector('.ays-pb-modal-close');
-  const title = dialog.querySelector('h2');
-  if (!close || !title || !overlay) return;
-
-  title.id = 'announcement-title';
-  dialog.setAttribute('role', 'dialog');
-  dialog.setAttribute('aria-modal', 'true');
-  dialog.setAttribute('aria-labelledby', title.id);
-  dialog.tabIndex = -1;
-  close.setAttribute('role', 'button');
-  close.setAttribute('aria-label', french ? 'Fermer l’annonce' : 'Close announcement');
-  close.tabIndex = 0;
-
-  if (french) {
-    const timer = dialog.querySelector('.ays_pb_timer span');
-    if (timer) timer.parentElement.replaceChildren('Fermeture dans ', timer, ' secondes');
-  }
-
-  // Keep the original popup's appearance, timing and dismissal handlers.
-  // Observe both the backdrop and the panel: the plugin hides them separately.
-  let open = false;
-  let returnFocus;
-  function updateFocus() {
-    const visible = !!dialog.getClientRects().length && getComputedStyle(overlay).visibility !== 'hidden';
-    if (visible === open) return;
-    open = visible;
-    if (open) {
-      returnFocus = document.activeElement;
-      dialog.focus({preventScroll: true});
-    } else if (dialog.contains(document.activeElement) || document.activeElement === document.body) {
-      const target = returnFocus && returnFocus !== document.body ? returnFocus : document.querySelector('header a[href]');
-      if (target && target.isConnected) target.focus({preventScroll: true});
-    }
-  }
-  const observer = new MutationObserver(updateFocus);
-  for (const node of [overlay, dialog]) {
-    observer.observe(node, {attributes: true, attributeFilter: ['class', 'style']});
-  }
-  updateFocus();
-
-  document.addEventListener('keydown', event => {
-    if (!open) return;
-    if (event.key === 'Escape' || (event.target === close && ['Enter', ' '].includes(event.key))) {
-      event.preventDefault();
-      event.stopImmediatePropagation();
-      close.click();
-      return;
-    }
-    if (event.key !== 'Tab') return;
-    const focusable = [...dialog.querySelectorAll('a[href], button:not([disabled]), [tabindex="0"]')]
-      .filter(node => node.getClientRects().length);
-    const first = focusable[0], last = focusable[focusable.length - 1];
-    const focused = document.activeElement;
-    if (event.shiftKey && (focused === first || focused === dialog || !dialog.contains(focused))) {
-      event.preventDefault();
-      last?.focus();
-    } else if (!event.shiftKey && (focused === last || !dialog.contains(focused))) {
-      event.preventDefault();
-      first?.focus();
-    }
-  }, true);
 });

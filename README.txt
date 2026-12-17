@@ -8,6 +8,9 @@ The preservation directory includes URL and checksum inventories and original se
 
 The public search metadata and sitemap use https://sogi123archive.org. The private ChatGPT copy requires owner access and sends a noindex response header. In the source repository, run npm ci and npm run seo to regenerate the catalogue links, page metadata and sitemaps. Run npm run seo:check to check the generated files. These commands use Node.js 22.17 or later and Python 3.
 
+Automatic deployment
+GitHub Actions validates the generated pages and usage tags on each push. The workflow on main deploys the checked commit to the sogi123 Vercel project. Pushes to main publish to sogi123archive.org. Other branches receive previews. The project uses the VERCEL_ORG_ID and VERCEL_PROJECT_ID repository variables and the sogi123-github-deploy OIDC policy for short-lived authentication. Keep this as the only deployment trigger. The public dist files must be regenerated and committed when changing the archive credit or search metadata.
+
 Archive usage counts
 The public Vercel site has a same-origin /api/usage endpoint. To enable reporting, set POSTHOG_HOST to the project's regional ingestion origin and POSTHOG_PROJECT_TOKEN to its project token in the Vercel production environment and deploy. Reporting is inactive without both values. The private copy and local previews do not send events.
 

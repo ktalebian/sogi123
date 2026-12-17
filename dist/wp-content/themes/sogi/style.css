@@ -4443,6 +4443,41 @@ footer .legal .legal-inner p {
 footer .legal .legal-inner .harc-attribution {
   color: #FFC700;
 }
+/* Keep the footer in view when images above the linked credit finish loading. */
+html:has(#archive-credit:target) {
+  scroll-behavior: auto;
+}
+footer .legal .archive-credit {
+  width: 90%;
+  margin: 0 auto;
+  padding: 1.4rem 0;
+  border-top: 1px solid #555;
+  color: #fff;
+  font-size: 1.4rem;
+  text-align: center;
+}
+footer .archive-credit svg {
+  display: inline-block;
+}
+footer .archive-credit a {
+  color: #FFC700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  white-space: nowrap;
+}
+@media (max-width: 480px) {
+  footer .legal .legal-inner {
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    padding: 1.4rem 0;
+    text-align: center;
+  }
+  footer .legal .legal-inner p {
+    margin: 0;
+    font-size: 1.4rem;
+  }
+}
 footer .our-impact {
   position: relative;
   z-index: 10;

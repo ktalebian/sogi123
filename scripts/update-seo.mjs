@@ -94,9 +94,27 @@ function archiveNotice(french) {
   </div>`;
 }
 
+// The public archive has its own credit, separate from the original site
+// copyright and design attribution. PDF reference guides have no theme footer.
+function archiveCredit($, path, french) {
+  const references = path.startsWith('/_archive/references/');
+  const anchor = $(references ? 'body > main' : 'footer .legal-inner');
+  if (anchor.length !== 1) throw new Error('Missing or ambiguous footer for ' + path);
+  const existing = $('.archive-credit');
+  if (existing.length > 1) throw new Error('Duplicate archive credit for ' + path);
+  const location = existing[0]?.sourceCodeLocation;
+  const start = location?.startOffset ?? anchor[0].sourceCodeLocation.endOffset;
+  const tag = references ? 'footer' : 'p';
+  // The captured WordPress emoji loader replaces text hearts with a remote image.
+  const heart = `<svg role="img" aria-label="${french ? 'amour' : 'love'}" width="1em" height="1em" viewBox="0 0 24 24" fill="#ff646d" style="vertical-align:-.12em"><path d="M12 22 3 13C-4 6 5-2 12 5 19-2 28 6 21 13Z"/></svg>`;
+  const label = french ? `Archive créée avec ${heart} par` : `Archive made with ${heart} by`;
+  const credit = `<${tag} id="archive-credit" class="archive-credit" data-nosnippet>${label} <a href="https://www.koushatalebian.com/">Kousha Talebian</a></${tag}>`;
+  return { start, end: location?.endOffset ?? start, replacement: location ? credit : '\n' + credit };
+}
+
 // Patch the parsed elements at their source locations. Serializing entire
 // captures would also rewrite the preserved WordPress markup, scripts and CSS.
-function updateDocument(source, $, generated) {
+function updateDocument(source, $, generated, { path, language }) {
   const title = $('head > title').first()[0];
   if (!title) throw new Error('Missing original title');
   const nodes = $('head').contents().toArray().filter(node =>
@@ -114,13 +132,16 @@ function updateDocument(source, $, generated) {
     }
     return { start, end, replacement };
   });
+  const french = language.startsWith('fr');
   const site = $('body > .site').first()[0];
   if (site) {
     const existing = $('body > .archive-notice').first()[0]?.sourceCodeLocation;
     const start = existing?.startOffset ?? site.sourceCodeLocation.startOffset;
-    const notice = archiveNotice($('html').attr('lang').startsWith('fr'));
+    const notice = archiveNotice(french);
     edits.push({ start, end: existing?.endOffset ?? start, replacement: existing ? notice : notice + '\n\t' });
   }
+  // The embedded podcast player is a standalone capture, not an archive page.
+  if (path !== '/_resources/podcast/') edits.push(archiveCredit($, path, french));
   let result = source;
   for (const { start, end, replacement } of edits.reverse()) {
     result = result.slice(0, start) + replacement + result.slice(end);
@@ -145,7 +166,7 @@ for (const file of globSync('**/*.html', { cwd: dist }).sort()) {
     if (entry) indexed.add(path);
     const language = entry?.language ?? $('html').attr('lang') ?? 'en-CA';
     const context = { path, language, group: entry?.group, $, $original: originalDocument(path), origin: ARCHIVE_ORIGIN };
-    result = updateDocument(source, $, metadata(context, entry));
+    result = updateDocument(source, $, metadata(context, entry), context);
   }
   if (source === result) continue;
   if (check) throw new Error('Stale archive metadata: ' + path);
